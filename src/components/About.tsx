@@ -1,0 +1,23 @@
+import { User } from "lucide-react";
+
+export default function About() {
+  return (
+    <section className="bg-white p-6 rounded-2xl border border-gray-200 h-full">
+      <div className="flex items-center gap-3 mb-4">
+        <User className="text-gray-700" />
+        <h2 className="text-xl font-bold">About</h2>
+      </div>
+      <div className="text-gray-600 text-sm space-y-4 leading-relaxed">
+        <p>
+          Im a BS Computer Science student at Pamantasan ng Lungsod ng Maynila, building a strong foundation in software engineering, information and operating systems, and automata theory. My technical work revolves around developing complex software solutions, ranging from frontend interfaces for a smart queuing systems to the development of my own programming language and compiler.
+        </p>
+        <p>
+          I am currently applying these skills to real-world scenarios, such as developing a Barangay Information Management System to streamline community record-keeping. Its goal is to bridge complex theoretical concepts with functional applications that solve immediate problems.
+        </p>
+        <p>
+          Lately, Ive been diving deeper into the intersection of full-stack development, data analytics, and thesis writing. As I advance in my studies, I am focused on integrating these emerging technologies to create smarter, data-driven software architectures.
+        </p>
+      </div>
+    </section>
+  );
+}
