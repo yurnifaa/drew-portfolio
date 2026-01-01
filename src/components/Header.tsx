@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { MapPin, Mail, FileText, Github, Facebook, Instagram } from "lucide-react";
+import { MapPin, Mail, FileText } from "lucide-react";
 
 export default function Header() {
   return (
@@ -33,17 +33,17 @@ export default function Header() {
         <div className="space-y-2 text-right">
           <div className="flex gap-2">
             <SocialLink 
-              href="https://facebook.com" 
+              href="https://www.facebook.com/yurnifaa" 
               icon={<Image src="/icons/facebook.png" width={16} height={16} alt="Facebook" />} 
               label="Jana Del Rosario" 
             />
             <SocialLink 
-              href="https://github.com" 
+              href="https://github.com/yurnifaa" 
               icon={<Image src="/icons/github.png" width={16} height={16} alt="GitHub" />} 
               label="Jana Del Rosario" 
             />
             <SocialLink 
-              href="https://instagram.com" 
+              href="https://www.instagram.com/yurnifaa" 
               icon={<Image src="/icons/instagram.png" width={16} height={16} alt="Instagram" />} 
               label="yurnifaa" 
             />
