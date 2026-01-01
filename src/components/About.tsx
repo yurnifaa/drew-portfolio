@@ -7,7 +7,7 @@ export default function About() {
         <User className="text-gray-700" />
         <h2 className="text-xl font-bold">About</h2>
       </div>
-      <div className="text-gray-600 text-sm space-y-4 leading-relaxed">
+      <div className="text-gray-600 text-sm space-y-4 leading-relaxed text-justify">
         <p>
           Im a BS Computer Science student at Pamantasan ng Lungsod ng Maynila, building a strong foundation in software engineering, information and operating systems, and automata theory. My technical work revolves around developing complex software solutions, ranging from frontend interfaces for a smart queuing systems to the development of my own programming language and compiler.
         </p>

@@ -1,8 +1,11 @@
 export default function Footer() {
   return (
-    <footer className="text-center text-gray-500 text-sm py-6">
-      <hr></hr>
-      <p>&copy; {new Date().getFullYear()} Jana Del Rosario. All rights reserved.</p>
+    <footer className="mt-12">
+      <hr className="border-gray-200 mb-6" /> 
+      
+      <p className="text-center text-black text-sm pb-6">
+        © 2026 Jana Del Rosario. All rights reserved.
+      </p>
     </footer>
   );
 }
