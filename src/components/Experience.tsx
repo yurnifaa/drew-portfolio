@@ -4,8 +4,8 @@ export default function Experience() {
   return (
     <section className="bg-white p-6 rounded-2xl border border-gray-200 h-full">
       <div className="flex items-center gap-3 mb-6">
-        <Briefcase className="text-gray-700" />
-        <h2 className="text-xl font-bold">Experience</h2>
+        <Briefcase size={18} strokeWidth={1.5} className="text-gray-700" />
+        <h2 className="text-xl font-black">Experience</h2>
       </div>
       <div className="space-y-6 relative before:absolute before:inset-0 before:ml-2 before:w-0.5 before:-translate-x-px before:bg-gray-200 before:h-full">
         <ExperienceItem

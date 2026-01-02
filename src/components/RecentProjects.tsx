@@ -1,12 +1,12 @@
-import { LayoutGrid, ExternalLink } from "lucide-react";
+import { LayoutPanelLeft, ExternalLink } from "lucide-react";
 import Image from "next/image";
 
 export default function RecentProjects() {
   return (
     <section className="bg-white p-6 rounded-2xl border border-gray-200 h-full">
       <div className="flex items-center gap-3 mb-6">
-        <LayoutGrid className="text-black" />
-        <h2 className="text-xl font-bold">Recent Projects</h2>
+        <LayoutPanelLeft size={18} strokeWidth={1.5} className="text-black" />
+        <h2 className="text-xl font-black">Recent Projects</h2>
       </div>
       <div className="space-y-4">
         <ProjectCard

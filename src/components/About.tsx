@@ -1,11 +1,11 @@
-import { User } from "lucide-react";
+import { BriefcaseBusiness } from "lucide-react";
 
 export default function About() {
   return (
     <section className="bg-white p-6 rounded-2xl border border-gray-200 h-full">
       <div className="flex items-center gap-3 mb-4">
-        <User className="text-gray-700" />
-        <h2 className="text-xl font-bold">About</h2>
+        <BriefcaseBusiness size={18} strokeWidth={1.5} className="text-gray-700" />
+        <h2 className="text-xl font-black">About</h2>
       </div>
       <div className="text-black text-[13px] space-y-4 leading-relaxed text-justify">
         <p>

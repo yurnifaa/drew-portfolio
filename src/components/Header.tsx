@@ -18,7 +18,7 @@ export default function Header() {
         />
         
         <div className="space-y-2">
-          <h1 className="text-2xl font-bold flex items-center gap-2">Jana Del Rosario
+          <h1 className="text-2xl font-black flex items-center gap-2">Jana Del Rosario
           <BadgeCheck size={24} className="text-white fill-blue-500" /></h1>
           <div className="space-y-1">
           

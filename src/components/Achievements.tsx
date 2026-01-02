@@ -4,8 +4,8 @@ export default function Achievements() {
   return (
     <section className="bg-white p-6 rounded-2xl border border-gray-200">
       <div className="flex items-center gap-3 mb-6">
-        <Trophy className="text-gray-700" />
-        <h2 className="text-xl font-bold">Achievements</h2>
+        <Trophy size={18} strokeWidth={1.5} className="text-gray-700" />
+        <h2 className="text-xl font-black">Achievements</h2>
       </div>
       <div className="space-y-4">
         <AchievementItem
@@ -36,7 +36,7 @@ export default function Achievements() {
 function AchievementItem({ title, description }: { title: string; description: string }) {
   return (
     <div className="flex items-start gap-3">
-      <BadgeCheck size={20} className="text-gray-700 shrink-0 mt-0.5" />
+      <BadgeCheck size={18} className="text-gray-700 shrink-0 mt-0.5" />
       <div>
         <h3 className="font-bold text-[15px]">{title}</h3>
         <p className="text-[12px] text-black">{description}</p>
