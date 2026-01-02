@@ -43,14 +43,14 @@ function ExperienceItem({ title, organization, year, isLast }: { title: string; 
   return (
     <div className={`relative flex items-start group ${!isLast ? 'pb-6' : ''}`}>
       <div className="absolute left-0 ml-2 h-full w-0.5 -translate-x-px bg-gray-200" aria-hidden="true"></div>
-      <div className="absolute left-0 ml-2 h-2 w-2 rounded-full bg-gray-400 ring-4 ring-white -translate-x-1/2"></div>
-      <div className="ml-6 flex-1">
+      <div className="absolute left-0 ml-2 h-3 w-3 rounded-full bg-gray-400 -translate-x-1/2"></div>
+      <div className="ml-8 flex-1">
         <div className="flex justify-between items-start">
           <div>
-            <h3 className="font-bold text-sm">{title}</h3>
-            <p className="text-xs text-gray-600 mt-1">{organization}</p>
+            <h3 className="font-bold text-[14px]">{title}</h3>
+            <p className="text-[12px] text-black">{organization}</p>
           </div>
-          <span className="text-xs font-medium text-gray-500 bg-gray-100 px-2 py-1 rounded-full">{year}</span>
+          <span className="text-[12px] font-medium text-black bg-gray-100 px-2 py-1 rounded-full">{year}</span>
         </div>
       </div>
     </div>

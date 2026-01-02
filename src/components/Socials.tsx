@@ -1,0 +1,40 @@
+import Image from "next/image";
+import { Link } from "lucide-react";
+
+export default function Socials() {
+  return (
+    <section className="bg-white p-6 rounded-2xl border border-gray-200">
+      <div className="flex items-center gap-4 mb-6">
+        <Link className="text-gray-900" size={20} />
+        <h2 className="text-xl font-bold">Let&apos;s Connect!</h2>
+      </div>
+
+      <div className="flex flex-col gap-2">
+        <SocialLink 
+          href="https://www.facebook.com/yurnifaa" 
+          icon={<Image src="/icons/facebook.png" width={20} height={20} alt="Facebook" />} 
+          label="Facebook" 
+        />
+        <SocialLink 
+          href="https://github.com/yurnifaa" 
+          icon={<Image src="/icons/github.png" width={20} height={20} alt="GitHub" />} 
+          label="Github" 
+        />
+        <SocialLink 
+          href="https://www.instagram.com/yurnifaa" 
+          icon={<Image src="/icons/insta.png" width={20} height={20} alt="Instagram" />} 
+          label="Instagram" 
+        />
+      </div>
+    </section>
+  );
+}
+
+function SocialLink({ href, icon, label }: { href: string; icon: React.ReactNode; label: string }) {
+  return (
+    <a href={href} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 bg-gray-50 hover:bg-gray-100 transition-colors px-4 py-3 rounded-xl border border-gray-100 group">
+      {icon}
+      <span className="text-[14px] font-semibold text-gray-700 group-hover:text-gray-900">{label}</span>
+    </a>
+  );
+}

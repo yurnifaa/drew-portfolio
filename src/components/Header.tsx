@@ -4,7 +4,7 @@ import { MapPin, Mail, FileText } from "lucide-react";
 
 export default function Header() {
   return (
-    <header className="bg-white p-6 rounded-2xl00 flex flex-col md:flex-row justify-between items-start gap-6">
+    <header className="bg-white rounded-2xl00 flex flex-col md:flex-row justify-between items-start gap-6">
       
       {/* Image + Profile Info + Socials */}
       <div className="flex items-start gap-6">
@@ -12,8 +12,8 @@ export default function Header() {
         <Image 
           src="/icons/Manon.jpg" 
           alt="Profile Picture" 
-          width={160} 
-          height={160} 
+          width={120} 
+          height={120} 
           className="rounded-xl shrink-0 object-cover"
         />
         
@@ -33,28 +33,6 @@ export default function Header() {
               delrosariojana9@gmail.com
             </a>
           </div>
-
-          {/* Social Links Section */}
-          <div className="pt-2">
-            <p className="font-bold text-sm mb-2">Lets connect!</p>
-            <div className="flex gap-2">
-              <SocialLink 
-                href="https://www.facebook.com/yurnifaa" 
-                icon={<Image src="/icons/facebook.png" width={16} height={16} alt="Facebook" />} 
-                label="Jana Del Rosario" 
-              />
-              <SocialLink 
-                href="https://github.com/yurnifaa" 
-                icon={<Image src="/icons/github.png" width={16} height={16} alt="GitHub" />} 
-                label="Jana Del Rosario" 
-              />
-              <SocialLink 
-                href="https://www.instagram.com/yurnifaa" 
-                icon={<Image src="/icons/insta.png" width={16} height={16} alt="Instagram" />} 
-                label="yurnifaa" 
-              />
-            </div>
-          </div>
         </div>
       </div>
 
@@ -65,14 +43,5 @@ export default function Header() {
       </Link>
 
     </header>
-  );
-}
-
-function SocialLink({ href, icon, label }: { href: string; icon: React.ReactNode; label: string }) {
-  return (
-    <a href={href} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 bg-gray-100 hover:bg-gray-200 transition-colors px-3 py-1.5 rounded-lg text-xs font-medium border border-gray-200">
-      {icon}
-      <span>{label}</span>
-    </a>
   );
 }

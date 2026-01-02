@@ -22,8 +22,8 @@ export default function RecentProjects() {
           iconPath="/icons/SmartBrgy.png"
         />
         <ProjectCard
-          title="SeaStack Programming Language"
-          description="A C-inspired programming language with an oceanic twist - built from scratch for automata theory and formal languages."
+          title="SeaStack | Programming Language"
+          description="A C-inspired programming language with an oceanic twist, built from scratch for automata theory and formal languages."
           link="https://github.com/yurnifaa/SeaStack"
           iconPath="/icons/SeaStack.png"
         />
@@ -52,12 +52,12 @@ function ProjectCard({ title, description, link, iconPath }: { title: string; de
           
           {/* Title + External Link Icon */}
           <div className="flex justify-between items-start mb-1">
-            <h3 className="font-bold text-sm text-black pr-2">{title}</h3>
-            <ExternalLink size={16} className="text-gray-400 group-hover:text-gray-600 shrink-0 mt-0.5" />
+            <h3 className="font-bold text-[15px] text-black pr-2">{title}</h3>
+            <ExternalLink size={18} className="text-gray-500 group-hover:text-gray-600 shrink-0 mt-0.5" />
           </div>
           
           {/* Description */}
-          <p className="text-xs text-gray-600 leading-relaxed text-justify">{description}</p>
+          <p className="text-[13px] text-black leading-relaxed text-justify">{description}</p>
         </div>
       </div>
     </a>

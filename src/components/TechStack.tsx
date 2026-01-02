@@ -3,8 +3,8 @@ import { Layers } from "lucide-react";
 export default function TechStack() {
   return (
     <section className="bg-white p-6 rounded-2xl border border-gray-200">
-      <div className="flex items-center gap-3 mb-6">
-        <Layers className="text-gray-700" />
+      <div className="flex items-center gap-3 mb-4">
+        <Layers className="text-gray-900" />
         <h2 className="text-xl font-bold">Tech Stack</h2>
       </div>
       
@@ -51,7 +51,7 @@ export default function TechStack() {
 function TechCategory({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <div>
-      <h3 className="text-sm font-bold mb-2">{title}</h3>
+      <h3 className="text-[14px] font-bold mb-2">{title}</h3>
       <div className="flex flex-wrap gap-2">
         {children}
       </div>
@@ -61,7 +61,7 @@ function TechCategory({ title, children }: { title: string; children: React.Reac
 
 function TechBadge({ name, link }: { name: string; link: string }) {
   return (
-    <a href={link} target="_blank" rel="noopener noreferrer" className="bg-gray-100 hover:bg-gray-200 transition-colors px-3 py-1 rounded-md text-xs font-medium text-gray-700 cursor-pointer">
+    <a href={link} target="_blank" rel="noopener noreferrer" className="bg-gray-100 hover:bg-gray-200 transition-colors px-3 py-1 rounded-md text-[13px] font-medium text-gray-700 cursor-pointer">
       {name}
     </a>
   );

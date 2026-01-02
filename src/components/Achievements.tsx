@@ -1,10 +1,10 @@
-import { Star, BadgeCheck } from "lucide-react";
+import { Trophy, BadgeCheck } from "lucide-react";
 
 export default function Achievements() {
   return (
-    <section className="bg-white p-6 rounded-2xl border border-gray-200 h-full">
+    <section className="bg-white p-6 rounded-2xl border border-gray-200">
       <div className="flex items-center gap-3 mb-6">
-        <Star className="text-gray-700" />
+        <Trophy className="text-gray-700" />
         <h2 className="text-xl font-bold">Achievements</h2>
       </div>
       <div className="space-y-4">
@@ -38,8 +38,8 @@ function AchievementItem({ title, description }: { title: string; description: s
     <div className="flex items-start gap-3">
       <BadgeCheck size={20} className="text-gray-700 shrink-0 mt-0.5" />
       <div>
-        <h3 className="font-bold text-sm">{title}</h3>
-        <p className="text-xs text-gray-600">{description}</p>
+        <h3 className="font-bold text-[15px]">{title}</h3>
+        <p className="text-[12px] text-black">{description}</p>
       </div>
     </div>
   );
