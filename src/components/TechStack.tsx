@@ -2,10 +2,10 @@ import { Layers } from "lucide-react";
 
 export default function TechStack() {
   return (
-    <section className="bg-zinc-900 p-6 rounded-2xl border border-zinc-800">
+    <section className="bg-zinc-900 p-6 rounded-2xl border border-zinc-800 drop-shadow-xl/60">
       <div className="flex items-center gap-3 mb-4">
-        <Layers size={18} strokeWidth={1.5} className="text-gray-400" />
-        <h2 className="text-xl font-black">Tech Stack</h2>
+        <Layers size={18} strokeWidth={1.5} className="text-red-500/70" />
+        <h2 className="text-xl text-red-500 font-black">Tech Stack</h2>
       </div>
       
       <div className="space-y-2">
@@ -97,12 +97,12 @@ function TechCategory({ title, children }: { title: string; children: React.Reac
 
 function TechBadge({ icon, name, link }: { icon?: React.ReactNode; name: string; link: string }) {
   return (
-    <a href={link} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 bg-zinc-800 hover:bg-zinc-700 transition-colors px-2 py-1 rounded-md text-[13px] font-medium text-gray-400 cursor-pointer">
+    <a href={link} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 bg-zinc-800 hover:bg-zinc-700 transition-colors px-2 py-1 rounded-md text-[13px] font-medium text-gray-400 cursor-pointer drop-shadow-md/20">
       <div className="shrink-0 flex items-center">
-        {icon}
+        {icon} 
       </div>
       
-      <span className="text-sm font-medium text-gray-400 group-hover:text-white">
+      <span className="text-sm font-medium text-gray-300 group-hover:text-white">
         {name}
       </span>
     </a>

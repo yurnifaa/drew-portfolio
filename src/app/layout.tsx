@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { JetBrains_Mono } from "next/font/google";
 import Dither from "@/components/Dither";
+import Footer from "@/components/Footer";
 import "./globals.css";
 
 const jetbrainsMono = JetBrains_Mono({
@@ -39,6 +40,7 @@ export default function RootLayout({
         </div>
 
         {children}
+        <Footer />
         
       </body>
     </html>

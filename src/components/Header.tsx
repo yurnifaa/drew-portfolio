@@ -5,9 +5,9 @@ import { MapPin, FileText, BadgeCheck, Mail } from "lucide-react";
 
 export default function Header() {
   return (
-    <header className="bg-zinc-900 p-6 rounded-2xl border border-zinc-800 flex flex-col md:flex-row justify-between items-start gap-6">
+    <header className="bg-zinc-900 p-6 rounded-2xl border border-zinc-800 flex flex-col md:flex-row justify-between items-start gap-6 drop-shadow-xl/60">
       
-      <div className="flex items-start gap-6">
+      <div className="flex items-start gap-6 drop-shadow-lg/70">
         <Image 
           src="/icons/Manon.jpg" 
           alt="Profile Picture" 
@@ -41,7 +41,7 @@ export default function Header() {
                 target="_blank" 
                 rel="noopener noreferrer"
                 // Dark mode button: White bg, Black text (inverted for contrast)
-                className="flex items-center gap-2 bg-white hover:bg-gray-200 transition-colors px-4 py-2 rounded-lg text-[13px] text-black font-bold"
+                className="flex items-center gap-2 bg-red-500 hover:bg-red-800 transition-colors px-4 py-2 rounded-lg text-[13px] text-black font-bold drop-shadow-md/20"
               >
                 <FileText size={16} />
                 <span>View Resume</span>
@@ -50,7 +50,7 @@ export default function Header() {
               <a 
                 href="mailto:delrosariojana9@gmail.com" 
                 // Dark mode button: Dark Zinc bg, White text
-                className="flex items-center gap-2 bg-zinc-800 hover:bg-zinc-700 transition-colors px-4 py-2 rounded-lg text-[13px] text-white font-medium"
+                className="flex items-center gap-2 bg-zinc-800 hover:bg-zinc-700 transition-colors px-4 py-2 rounded-lg text-[13px] text-white font-medium drop-shadow-md/20" 
               >
                 <Mail size={14} />
                 <span>Send Email</span>

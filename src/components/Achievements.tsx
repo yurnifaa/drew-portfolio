@@ -2,10 +2,10 @@ import { Trophy, BadgeCheck } from "lucide-react";
 
 export default function Achievements() {
   return (
-    <section className="bg-zinc-900 p-6 rounded-2xl border border-zinc-800">
+    <section className="bg-zinc-900 p-6 rounded-2xl border border-zinc-800 drop-shadow-xl/60">
       <div className="flex items-center gap-3 mb-6">
-        <Trophy size={18} strokeWidth={1.5} className="text-gray-400" />
-        <h2 className="text-xl font-black">Achievements</h2>
+        <Trophy size={18} strokeWidth={1.5} className="text-red-500/70" />
+        <h2 className="text-xl text-red-500 font-black">Achievements</h2>
       </div>
       <div className="space-y-4">
         <AchievementItem
@@ -13,11 +13,11 @@ export default function Achievements() {
           description="TESDA Passer (2025)"
         />
         <AchievementItem
-          title="Dean's Lister"
+          title="Computer Science Dean's Lister"
           description="Pamantasan ng Lungsod ng Maynila (2026)"
         />
         <AchievementItem
-          title="Academic Achiever"
+          title="Computer Science Academic Achiever"
           description="Pamantasan ng Lungsod ng Maynila (2023 - 2026)"
         />
         <AchievementItem
@@ -36,10 +36,10 @@ export default function Achievements() {
 function AchievementItem({ title, description }: { title: string; description: string }) {
   return (
     <div className="flex items-start gap-3">
-      <BadgeCheck size={18} className="text-gray-400 shrink-0 mt-0.5" />
+      <BadgeCheck size={18} className="text-red-500/70 shrink-0 mt-0.5" />
       <div>
         <h3 className="font-bold text-[15px]">{title}</h3>
-        <p className="text-[12px] text-white">{description}</p>
+        <p className="text-[12px] text-red-400/80">{description}</p>
       </div>
     </div>
   );

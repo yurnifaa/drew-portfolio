@@ -3,10 +3,10 @@ import { Link } from "lucide-react";
 
 export default function Socials() {
   return (
-    <section className="bg-zinc-900 p-6 rounded-2xl border border-zinc-800">
+    <section className="bg-zinc-900 p-6 rounded-2xl border border-zinc-800 drop-shadow-xl/60">
       <div className="flex items-center gap-4 mb-6">
-        <Link size={16} strokeWidth={1.5} className="text-white" />
-        <h2 className="text-xl font-black">Let&apos;s Connect!</h2>
+        <Link size={16} strokeWidth={1.5} className="text-red-500/70" />
+        <h2 className="text-xl text-red-500 font-black">Let&apos;s Connect!</h2>
       </div>
 
       <div className="flex flex-col gap-2">

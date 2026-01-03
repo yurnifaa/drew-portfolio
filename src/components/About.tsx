@@ -2,10 +2,10 @@ import { BriefcaseBusiness } from "lucide-react";
 
 export default function About() {
   return (
-    <section className="bg-zinc-900 p-6 rounded-2xl border border-zinc-800 h-full">
+    <section className="bg-zinc-900 p-6 rounded-2xl border border-zinc-800 h-full drop-shadow-xl/60">
       <div className="flex items-center gap-3 mb-4">
-        <BriefcaseBusiness size={18} strokeWidth={1.5} className="text-gray-400" />
-        <h2 className="text-xl font-black">About</h2>
+        <BriefcaseBusiness size={18} strokeWidth={1.5} className="text-red-500/70" />
+        <h2 className="text-xl text-red-500 font-black">About</h2>
       </div>
       <div className="text-white text-[13px] space-y-4 leading-relaxed text-justify">
         <p>
