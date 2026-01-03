@@ -5,32 +5,49 @@ import TechStack from "@/components/TechStack";
 import RecentProjects from "@/components/RecentProjects";
 import Achievements from "@/components/Achievements";
 import Socials from "@/components/Socials";
-import Footer from "@/components/Footer";
+import Reveal from "@/components/Reveal";
 
 export default function Home() {
   return (
     <main className="min-h-screen p-4 md:p-8 max-w-5xl mx-auto space-y-6">
-      <Header />
+      
+      {/* We usually don't animate the Header, or give it a small delay */}
+      <Reveal>
+        <Header />
+      </Reveal>
       
       <div className="grid grid-cols-1 md:grid-cols-5 gap-6">
         
         <div className="md:col-span-3">
-          <About />
+          <Reveal delay={0.1}>
+            <About />
+          </Reveal>
         </div>
 
         <div className="md:col-span-2">
-          <Experience />
+          <Reveal delay={0.2}>
+            <Experience />
+          </Reveal>
         </div>
         
       </div>
 
-      <TechStack />
+      <Reveal delay={0.1}>
+        <TechStack />
+      </Reveal>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <RecentProjects />
+        <Reveal delay={0.2}>
+          <RecentProjects />
+        </Reveal>
+        
         <div className="flex flex-col gap-6">
-          <Achievements />
-          <Socials />
+          <Reveal delay={0.3}>
+            <Achievements />
+          </Reveal>
+          <Reveal delay={0.4}>
+            <Socials />
+          </Reveal>
         </div>
       </div>
     </main>

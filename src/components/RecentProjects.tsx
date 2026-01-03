@@ -53,7 +53,7 @@ function ProjectCard({ title, description, link, iconPath }: { title: string; de
           {/* Title + External Link Icon */}
           <div className="flex justify-between items-start mb-1">
             <h3 className="font-bold text-[15px] text-white pr-2">{title}</h3>
-            <ExternalLink size={18} className="text-gray-500 group-hover:text-gray-600 shrink-0 mt-0.5" />
+            <ExternalLink size={18} className="text-gray-500 group-hover:text-white/80 shrink-0 mt-0.5" />
           </div>
           
           {/* Description */}

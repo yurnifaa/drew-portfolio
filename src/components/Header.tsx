@@ -30,8 +30,8 @@ export default function Header() {
             </div>
 
             {/* Occupation */}
-            <div className="flex items-center gap-3 text-[18px] text-red-500 font-bold mt-4">
-               <span>Full-Stack Developer \ Computer Science Student</span>
+            <div className="flex items-center gap-3 text-[18px] text-red-500 font-black mt-4 text-shadow-md">
+               <span>Full-Stack Developer / BSCS Student</span>
             </div>
             
             {/* Buttons Row */}
@@ -41,7 +41,7 @@ export default function Header() {
                 target="_blank" 
                 rel="noopener noreferrer"
                 // Dark mode button: White bg, Black text (inverted for contrast)
-                className="flex items-center gap-2 bg-red-500 hover:bg-red-800 transition-colors px-4 py-2 rounded-lg text-[13px] text-black font-bold drop-shadow-md/20"
+                className="flex items-center gap-2 bg-red-500 hover:bg-red-800 transition-colors px-3 py-1 rounded-lg text-[13px] text-black font-black drop-shadow-md"
               >
                 <FileText size={16} />
                 <span>View Resume</span>
@@ -50,7 +50,7 @@ export default function Header() {
               <a 
                 href="mailto:delrosariojana9@gmail.com" 
                 // Dark mode button: Dark Zinc bg, White text
-                className="flex items-center gap-2 bg-zinc-800 hover:bg-zinc-700 transition-colors px-4 py-2 rounded-lg text-[13px] text-white font-medium drop-shadow-md/20" 
+                className="flex items-center gap-2 bg-zinc-800 hover:bg-zinc-700 transition-colors px-4 py-2 rounded-lg text-[13px] text-white font-medium drop-shadow-md" 
               >
                 <Mail size={14} />
                 <span>Send Email</span>
