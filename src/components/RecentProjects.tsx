@@ -3,9 +3,9 @@ import Image from "next/image";
 
 export default function RecentProjects() {
   return (
-    <section className="bg-white p-6 rounded-2xl border border-gray-200 h-full">
+    <section className="bg-zinc-900 p-6 rounded-2xl border border-zinc-800 h-full">
       <div className="flex items-center gap-3 mb-6">
-        <LayoutPanelLeft size={18} strokeWidth={1.5} className="text-black" />
+        <LayoutPanelLeft size={18} strokeWidth={1.5} className="text-white" />
         <h2 className="text-xl font-black">Recent Projects</h2>
       </div>
       <div className="space-y-4">
@@ -34,7 +34,7 @@ export default function RecentProjects() {
 
 function ProjectCard({ title, description, link, iconPath }: { title: string; description: string; link: string; iconPath: string }) {
   return (
-    <a href={link} target="_blank" rel="noopener noreferrer" className="block group p-4 bg-gray-50 hover:bg-gray-100 rounded-xl transition-colors border border-gray-100">
+    <a href={link} target="_blank" rel="noopener noreferrer" className="block group p-4 bg-zinc-800/50 hover:bg-zinc-800 rounded-xl transition-colors border border-zinc-800">
 
       <div className="flex items-start gap-4">
         
@@ -52,12 +52,12 @@ function ProjectCard({ title, description, link, iconPath }: { title: string; de
           
           {/* Title + External Link Icon */}
           <div className="flex justify-between items-start mb-1">
-            <h3 className="font-bold text-[15px] text-black pr-2">{title}</h3>
+            <h3 className="font-bold text-[15px] text-white pr-2">{title}</h3>
             <ExternalLink size={18} className="text-gray-500 group-hover:text-gray-600 shrink-0 mt-0.5" />
           </div>
           
           {/* Description */}
-          <p className="text-[13px] text-black leading-relaxed text-justify">{description}</p>
+          <p className="text-[13px] text-white leading-relaxed text-justify">{description}</p>
         </div>
       </div>
     </a>

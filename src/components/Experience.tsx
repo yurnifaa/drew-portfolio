@@ -2,12 +2,12 @@ import { Briefcase } from "lucide-react";
 
 export default function Experience() {
   return (
-    <section className="bg-white p-6 rounded-2xl border border-gray-200 h-full">
+    <section className="bg-zinc-900 p-6 rounded-2xl border border-zinc-800 h-full">
       <div className="flex items-center gap-3 mb-6">
-        <Briefcase size={18} strokeWidth={1.5} className="text-gray-700" />
+        <Briefcase size={18} strokeWidth={1.5} className="text-gray-400" />
         <h2 className="text-xl font-black">Experience</h2>
       </div>
-      <div className="space-y-6 relative before:absolute before:inset-0 before:ml-2 before:w-0.5 before:-translate-x-px before:bg-gray-200 before:h-full">
+      <div className="space-y-6 relative before:absolute before:inset-0 before:ml-2 before:w-0.5 before:-translate-x-px before:bg-zinc-800 before:h-full">
         <ExperienceItem
           title="BS Computer Science"
           organization="Pamantasan ng Lungsod ng Maynila"
@@ -43,14 +43,14 @@ function ExperienceItem({ title, organization, year, isLast }: { title: string; 
   return (
     <div className={`relative flex items-start group ${!isLast ? 'pb-6' : ''}`}>
       <div className="absolute left-0 ml-2 h-full w-0.5 -translate-x-px bg-gray-200" aria-hidden="true"></div>
-      <div className="absolute left-0 ml-2 h-3 w-3 rounded-full bg-gray-400 -translate-x-1/2"></div>
+      <div className="absolute left-0 ml-2 h-3 w-3 rounded-full bg-zinc-600 -translate-x-1/2"></div>
       <div className="ml-8 flex-1">
         <div className="flex justify-between items-start">
           <div>
             <h3 className="font-bold text-[14px]">{title}</h3>
-            <p className="text-[12px] text-black">{organization}</p>
+            <p className="text-[12px] text-white">{organization}</p>
           </div>
-          <span className="text-[12px] font-medium text-black bg-gray-100 px-2 py-1 rounded-full">{year}</span>
+          <span className="text-[12px] font-medium bg-zinc-800 text-zinc-300 px-2 py-1 rounded-full">{year}</span>
         </div>
       </div>
     </div>

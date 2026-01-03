@@ -1,68 +1,64 @@
+/* src/components/Header.tsx */
 import Link from "next/link";
 import Image from "next/image";
 import { MapPin, FileText, BadgeCheck, Mail } from "lucide-react";
 
 export default function Header() {
   return (
-    <header className="bg-white rounded-2xl00 flex flex-col md:flex-row justify-between items-start gap-6">
+    <header className="bg-zinc-900 p-6 rounded-2xl border border-zinc-800 flex flex-col md:flex-row justify-between items-start gap-6">
       
-      {/* Image + Profile Info + Socials */}
       <div className="flex items-start gap-6">
-        {/* Profile Picture */}
         <Image 
           src="/icons/Manon.jpg" 
           alt="Profile Picture" 
           width={150} 
           height={150} 
-          className="rounded-lg shrink-0 object-cover"
+          className="rounded-lg shrink-0 object-cover border border-zinc-800"
         />
         
         <div className="space-y-2">
-          <h1 className="text-2xl font-black flex items-center gap-2">Jana Del Rosario
-          <BadgeCheck size={24} className="text-white fill-blue-500" /></h1>
-          <div className="space-y-1">
-          
-          {/* Location */}
-          <div className="flex items-center gap-2 text-black text-sm">
-            <MapPin size={16} />
-            <span>Metro Manila, Philippines</span>
-          </div>
+          <h1 className="text-2xl font-black text-white flex items-center gap-2">
+            Jana Del Rosario
+            <BadgeCheck size={24} className="text-zinc-900 fill-red-500" />
+          </h1>
 
-          {/* Occupation */}
           <div className="space-y-1">
-          <div className="flex items-center gap-3 text-black text-bl font-semibold mt-4">
-            <span>Full-Stack Developer \ Computer Science Student</span>
-        </div>
-          
-          {/* Buttons Row */}
-          <div className="flex flex-wrap gap-3 mt-3">
+            {/* Location */}
+            <div className="flex items-center gap-2 text-gray-300 text-sm">
+              <MapPin size={16} />
+              <span>Metro Manila, Philippines</span>
+            </div>
+
+            {/* Occupation */}
+            <div className="flex items-center gap-3 text-[18px] text-red-500 font-bold mt-4">
+               <span>Full-Stack Developer \ Computer Science Student</span>
+            </div>
             
-            {/* Resume Button */}
-            <Link 
-              href="/resume"
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="flex items-center gap-2 bg-gray-900 hover:bg-gray-200 transition-colors px-4 py-2 rounded-lg text-[13px] text-white font-medium"
-            >
-              <FileText size={16} />
-              <span>View Resume</span>
-            </Link>
+            {/* Buttons Row */}
+            <div className="flex flex-wrap gap-3 mt-3">
+              <Link 
+                href="/resume"
+                target="_blank" 
+                rel="noopener noreferrer"
+                // Dark mode button: White bg, Black text (inverted for contrast)
+                className="flex items-center gap-2 bg-white hover:bg-gray-200 transition-colors px-4 py-2 rounded-lg text-[13px] text-black font-bold"
+              >
+                <FileText size={16} />
+                <span>View Resume</span>
+              </Link>
 
-            {/* Send Email Button */}
-            <a 
-              href="mailto:delrosariojana9@gmail.com" 
-              className="flex items-center gap-2 bg-gray-100 hover:bg-gray-200 transition-colors px-4 py-2 rounded-lg text-[13px] font-medium"
-            >
-              <Mail size={14} />
-              <span>Send Email</span>
-            </a>
-
+              <a 
+                href="mailto:delrosariojana9@gmail.com" 
+                // Dark mode button: Dark Zinc bg, White text
+                className="flex items-center gap-2 bg-zinc-800 hover:bg-zinc-700 transition-colors px-4 py-2 rounded-lg text-[13px] text-white font-medium"
+              >
+                <Mail size={14} />
+                <span>Send Email</span>
+              </a>
+            </div>
           </div>
         </div>
       </div>
-    </div>
-  </div>
-
     </header>
   );
 }

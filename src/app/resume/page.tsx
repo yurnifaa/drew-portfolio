@@ -6,13 +6,13 @@ export default function ResumePage() {
   const isResumeAvailable = true; 
 
 return (
-    <div className="min-h-screen bg-gray-50 flex flex-col">
+    <div className="min-h-screen bg-zinc-800/50 flex flex-col">
       
       {/* HEADER BAR */}
-      <div className="bg-white border-b border-gray-200 p-4 flex items-center relative top-0 z-10 h-16">
+      <div className="bg-zinc-900 border-b border-zinc-800 p-4 flex items-center relative top-0 z-10 h-16">
         
         {/* Back Button */}
-        <Link href="/" className="flex items-center gap-2 text-sm font-medium text-gray-600 hover:text-gray-900 transition-colors z-20">
+        <Link href="/" className="flex items-center gap-2 text-sm font-medium text-gray-600 hover:text-white transition-colors z-20">
           <ChevronLeft size={16} />
           Back to Portfolio
         </Link>
@@ -30,13 +30,13 @@ return (
           /* PDF VIEWER with Toolbar Hidden */
           <iframe 
             src="/resume.pdf#toolbar=0&navpanes=0&scrollbar=0" 
-            className="w-full h-[85vh] max-w-7xl bg-white rounded-md shadow-sm border border-gray-200"
+            className="w-full h-[85vh] max-w-7xl bg-zinc-900 rounded-md shadow-sm border border-gray-200"
             title="Resume"
           />
         ) : (
         
           /* "UNAVAILABLE" MESSAGE CARD */
-          <div className="bg-white p-8 rounded-2xl border border-gray-200 text-center max-w-md shadow-sm">
+          <div className="bg-zinc-900 p-8 rounded-2xl border border-gray-200 text-center max-w-md shadow-sm">
             <div className="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-4">
               <AlertCircle className="text-orange-600" size={24} />
             </div>

@@ -2,12 +2,12 @@ import { BriefcaseBusiness } from "lucide-react";
 
 export default function About() {
   return (
-    <section className="bg-white p-6 rounded-2xl border border-gray-200 h-full">
+    <section className="bg-zinc-900 p-6 rounded-2xl border border-zinc-800 h-full">
       <div className="flex items-center gap-3 mb-4">
-        <BriefcaseBusiness size={18} strokeWidth={1.5} className="text-gray-700" />
+        <BriefcaseBusiness size={18} strokeWidth={1.5} className="text-gray-400" />
         <h2 className="text-xl font-black">About</h2>
       </div>
-      <div className="text-black text-[13px] space-y-4 leading-relaxed text-justify">
+      <div className="text-white text-[13px] space-y-4 leading-relaxed text-justify">
         <p>
           Im a BS Computer Science student at Pamantasan ng Lungsod ng Maynila, building a strong foundation in software engineering, information and operating systems, and automata theory. My technical work revolves around developing complex software solutions, ranging from frontend interfaces for a smart queuing systems to the development of my own programming language and compiler.
         </p>
