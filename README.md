@@ -12,7 +12,8 @@ A high-performance, interactive portfolio website built to showcase my work as a
 
 ## Overview
 
-![Portfolio Screenshot](./public/screenshot_1.png)(./public/screenshot_2.png)
+![Portfolio Screenshot](./public/screenshot_1.png)
+![Portfolio Screenshot](./public/screenshot_2.png)
 ### [🔴 Live Demo](https://your-live-link-here.com)
 
 This portfolio was designed to be more than just a resume; it's a demonstration of my technical capabilities. Building this allowed me to bridge the gap between creative design and engineering, particularly in integrating complex 3D graphics into a performant React application.
