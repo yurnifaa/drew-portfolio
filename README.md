@@ -43,6 +43,4 @@ If you are using Three.js in Next.js, always isolate your canvas in a separate c
 I am always open to discussing new projects, creative ideas, or opportunities to be part of your visions.
 
 * **Jana Del Rosario**
-* [![LinkedIn](https://skills.syvixor.com/api/icons?perline=15&i=instagram)](https://www.instagram.com/yurnifaa)
-* [![Facebook](https://skills.syvixor.com/api/icons?perline=15&i=facebook)](https://www.facebook.com/yurnifaa)
-* [![Gmail](https://skills.syvixor.com/api/icons?perline=15&i=gmail)](mailto:delrosariojana9@gmail.com)
+[![LinkedIn](https://skills.syvixor.com/api/icons?perline=15&i=instagram)](https://www.instagram.com/yurnifaa)[![Facebook](https://skills.syvixor.com/api/icons?perline=15&i=facebook)](https://www.facebook.com/yurnifaa)[![Gmail](https://skills.syvixor.com/api/icons?perline=15&i=gmail)](mailto:delrosariojana9@gmail.com)
