@@ -1,8 +1,8 @@
-# Jana Del Rosario | Portfolio
+# 👋 Jana Del Rosario | Portfolio
 
 A high-performance, interactive portfolio website built to showcase my work as a Full-Stack Developer and Computer Science student. This project emphasizes modern web technologies, 3D interactivity, and strict performance optimization.
 
-## Table of Contents
+## 📑 Table of Contents
 
 - [Overview](#overview)
 - [Built With](#built-with)
@@ -10,7 +10,7 @@ A high-performance, interactive portfolio website built to showcase my work as a
 - [Contact](#contact)
 - [Acknowledgements](#acknowledgements)
 
-## Overview
+## 📖 Overview
 
 ![Portfolio Screenshot](./public/screenshot_1.png)
 ![Portfolio Screenshot](./public/screenshot_2.png)
@@ -28,12 +28,7 @@ If you are using Three.js in Next.js, always isolate your canvas in a separate c
 
 ### Built With
 
-* [![Next.js](https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
-* [![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactjs.org/)
-* [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
-* [![Three.js](https://img.shields.io/badge/Three.js-black?style=for-the-badge&logo=three.js&logoColor=white)](https://docs.pmnd.rs/react-three-fiber)
-* [![Framer Motion](https://img.shields.io/badge/Framer_Motion-black?style=for-the-badge&logo=framer&logoColor=blue)](https://www.framer.com/motion/)
-* [![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+* [![Next.js](https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/) [![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactjs.org/) [![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactjs.org/) [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/) [![Three.js](https://img.shields.io/badge/Three.js-black?style=for-the-badge&logo=three.js&logoColor=white)](https://docs.pmnd.rs/react-three-fiber) [![Framer Motion](https://img.shields.io/badge/Framer_Motion-black?style=for-the-badge&logo=framer&logoColor=blue)](https://www.framer.com/motion/) [![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 
 ## Features
 
