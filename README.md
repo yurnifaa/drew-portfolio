@@ -26,13 +26,11 @@ This portfolio was designed to be more than just a resume; it's a demonstration 
 **Tips for others:**
 If you are using Three.js in Next.js, always isolate your canvas in a separate component and load it dynamically with `ssr: false`. It saves seconds of blocking time on the main thread!
 
-### Built With
+### 🛠️ Tech Stack used
 
-* [![Next.js](https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/) [![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactjs.org/) [![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactjs.org/) [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/) [![Three.js](https://img.shields.io/badge/Three.js-black?style=for-the-badge&logo=three.js&logoColor=white)](https://docs.pmnd.rs/react-three-fiber) [![Framer Motion](https://img.shields.io/badge/Framer_Motion-black?style=for-the-badge&logo=framer&logoColor=blue)](https://www.framer.com/motion/) [![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+* [![Next.js](https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/) [![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactjs.org/) [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/) [![Three.js](https://img.shields.io/badge/Three.js-black?style=for-the-badge&logo=three.js&logoColor=white)](https://docs.pmnd.rs/react-three-fiber) [![Framer Motion](https://img.shields.io/badge/Framer_Motion-black?style=for-the-badge&logo=framer&logoColor=blue)](https://www.framer.com/motion/) [![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 
-## Features
-
-This application solves the problem of "boring portfolios" by engaging users immediately while respecting their device's resources.
+## 🎲 Features
 
 * **Interactive 3D Background:** A custom "Dithered Waves" shader that reacts to mouse movement, providing a unique visual identity without using video files.
 * **Scroll Reveals:** Sections smoothly fade and slide in using Framer Motion, creating a polished, app-like feel.
@@ -40,19 +38,11 @@ This application solves the problem of "boring portfolios" by engaging users imm
 * **Performance Optimized:** Achieved 90+ Lighthouse Performance scores by implementing dynamic imports and `useEffect` delays for heavy assets.
 * **Dark Mode Theming:** Custom Tailwind color schemes using `oklch` colors for vibrant, accessible contrast.
 
-## Contact
+## 🔗 Contact
 
 I am always open to discussing new projects, creative ideas, or opportunities to be part of your visions.
 
 * **Jana Del Rosario**
-* [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-linkedin-profile)
-* [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/your-github-username)
-* [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@example.com)
-
-## Acknowledgements
-
-Special thanks to the resources and communities that helped make this project possible:
-
-* **React Three Fiber Documentation:** For making Three.js accessible in the React ecosystem.
-* **Lighthouse:** For providing the metrics needed to truly optimize web performance.
-* **Lucide React:** For the clean, lightweight icon set used throughout the UI.
+* [![LinkedIn](https://img.shields.io/badge/Instagram-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.instagram.com/yurnifaa)
+* [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://www.facebook.com/yurnifaa)
+* [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:delrosariojana9@gmail.com)
