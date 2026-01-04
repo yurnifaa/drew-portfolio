@@ -8,7 +8,7 @@ const experiences = [
   },
   {
     title: "Junior Officers",
-    organization: "PLM College of Information Systems and Technology Management",
+    organization: "PLM College of Information Systems and Technology Management - Student Council",
     year: "2025",
   },
   {

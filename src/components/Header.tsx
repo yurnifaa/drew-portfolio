@@ -13,7 +13,7 @@ export default function Header() {
           alt="Profile Picture" 
           width={150} 
           height={150} 
-          className="rounded-lg shrink-0 object-cover border border-zinc-800"
+          className="rounded-lg shrink-0 object-cover border border-zinc-800 hover:image-hover-transition"
         />
         
         <div className="space-y-2">
