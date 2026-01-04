@@ -12,7 +12,8 @@ export default function Header() {
           src="/icons/Manon.jpg" 
           alt="Profile Picture" 
           width={150} 
-          height={150} 
+          height={150}
+          priority
           className="rounded-lg shrink-0 object-cover border border-zinc-800 hover:image-hover-transition"
         />
         

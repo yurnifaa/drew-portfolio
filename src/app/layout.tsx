@@ -1,13 +1,15 @@
 import type { Metadata } from "next";
 import { JetBrains_Mono } from "next/font/google";
-import Dither from "@/components/Dither";
 import Footer from "@/components/Footer";
+import DitherWrapper from "@/components/DitherWrapper";
 import "./globals.css";
 
+// 1. Optimize the font (Fixes LCP by showing text immediately)
 const jetbrainsMono = JetBrains_Mono({
   subsets: ["latin"],
   weight: ["100", "200", "300", "400", "500", "600", "700", "800"],
   variable: "--font-jetbrains",
+  display: "swap",
 });
 
 export const metadata: Metadata = {
@@ -24,9 +26,9 @@ export default function RootLayout({
     <html lang="en" className="dark">
       <body className={`${jetbrainsMono.className} antialiased relative`}>
 
-        {/* Background Animation */}
+        {/* 2. Use the Wrapper (It handles the lazy loading internally) */}
         <div className="fixed inset-0 -z-10 w-full h-full">
-          <Dither
+          <DitherWrapper
             waveColor={[0.5843137254901961, 0.17647058823529413, 0.17647058823529413]}
             disableAnimation={false}
             enableMouseInteraction={true}
