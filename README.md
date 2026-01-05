@@ -22,27 +22,28 @@ This portfolio was designed to be more than just a resume; it's a demonstration 
 
 ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white)
 
-## Structure
-- Name 
+## 🏗️ Structure
+▶️ Header
+  - Name
   - Location
   - Profession
   - Resume
   - Gmail
-- About
+▶️ About
   - About myself, my Interests, Goals and Hobbies.
-- Experiences
+▶️ Experiences
   - A timeline of my academic journey and leadership roles.
-- Tech Stacks
+▶️ Tech Stacks
   - My preferred technologies and tools for building performant, scalable applications.
-- Recent Projects
+▶️ Recent Projects
   - A selection of my technical work, ranging from system architecture to frontend designs.
-- Achievements
+▶️ Achievements
   - Recognition I received for academic excellence and technical contributions.
-- Socials
+▶️ Socials
   - Facebook
   - Github
   - Instagram
-- Footer
+▶️ Footer
   - Copyright
 
 ## 🌐 Socials
