@@ -24,26 +24,27 @@ This portfolio was designed to be more than just a resume; it's a demonstration 
 ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white)
 
 ## 🏗️ Structure
-▶️ Name<br>
+- Header
+  - Name
   - Location
   - Profession
   - Resume
-  - Gmail<br>
-▶️ About<br>
-  - About myself, my Interests, Goals and Hobbies.<br>
-▶️ Experiences<br>
-  - A timeline of my academic journey and leadership roles.<br>
-▶️ Tech Stacks<br>
-  - My preferred technologies and tools for building performant, scalable applications.<br>
-▶️ Recent Projects<br>
-  - A selection of my technical work, ranging from system architecture to frontend designs.<br>
-▶️ Achievements<br>
-  - Recognition I received for academic excellence and technical contributions.<br>
-▶️ Socials<br>
+  - Gmail
+- About
+  - About myself, my Interests, Goals and Hobbies.
+- Experiences
+  - A timeline of my academic journey and leadership roles.
+- Tech Stacks
+  - My preferred technologies and tools for building performant, scalable applications.
+- Recent Projects\
+  - A selection of my technical work, ranging from system architecture to frontend designs.
+- Achievements\
+  - Recognition I received for academic excellence and technical contributions.
+- Socials
   - Facebook
   - Github
-  - Instagram<br>
-▶️ Footer<br>
+  - Instagram
+- Footer
   - Copyright
 
 ## 🌐 Socials
