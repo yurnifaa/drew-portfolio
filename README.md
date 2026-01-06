@@ -1,6 +1,6 @@
 # 👋 Jana Del Rosario | Portfolio
 
-This is a personal portfolio built to showcase my journey as a developer into Full-Stack Development alongside my Computer Science studies as a 3rd year college student. This portfolio was designed to be more than just a resume; it's a demonstration of my technical capabilities when it comes to different technology stacks. Building this allowed me to bridge the gap between creative design and engineering, particularly in integrating complex 3D graphics into a performant React application.
+This is a personal portfolio built to showcase my journey as a developer into Full-Stack Development alongside my Computer Science studies as a 3rd year college student. This portfolio was designed to be more than just a resume; it's a demonstration of my technical capabilities when it comes to different technology stacks.
 
 ![Portfolio Screenshot](./public/screenshot_1.png)
 ![Portfolio Screenshot](./public/screenshot_2.png)
@@ -10,7 +10,7 @@ This is a personal portfolio built to showcase my journey as a developer into Fu
 ### 🔴 Live Demo
 🔗 https://your-live-link-here.com
 
-This website is deployed using Netlify, developed with TypeScript on the Next.js framework, and styled with React and Tailwind CSS. This project emphasizes modern web technologies, animation, and 3D interactivity. It is fully responsive and server-side rendered to ensure fast loading and a clean UI on any device.
+This website is deployed using Netlify, developed with TypeScript on the Next.js framework, and styled with React and Tailwind CSS. This project emphasizes modern web technologies, animation, and 3D interactivity. It is fully responsive and server-side rendered to ensure fast loading and a clean UI on any device. Building this allowed me to bridge the gap between creative design and engineering, particularly in integrating complex 3D graphics into a performant React application.
 
 ### 🛠️ Tech Stack
 
