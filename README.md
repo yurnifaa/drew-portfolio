@@ -17,7 +17,7 @@ This is a personal portfolio built to showcase my journey as a developer into Fu
 ### 🔴 Live Demo
 🔗 https://your-live-link-here.com
 
-This website is deployed using Netlify, developed with TypeScript on the Next.js framework, and styled with React and Tailwind CSS. This project emphasizes modern web technologies, animation, and 3D interactivity. The site is fully responsive and server-side rendered to ensure fast loading and a clean UI on any device.
+This website is deployed using Netlify, developed with TypeScript on the Next.js framework, and styled with React and Tailwind CSS. This project emphasizes modern web technologies, animation, and 3D interactivity. It is fully responsive and server-side rendered to ensure fast loading and a clean UI on any device.
 
 ### 🛠️ Tech Stack
 
