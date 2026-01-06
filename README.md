@@ -17,35 +17,42 @@ This is a personal portfolio built to showcase my journey as a developer into Fu
 ### 🔴 Live Demo
 🔗 https://your-live-link-here.com
 
-This website is deployed using Netlify and developed with TypeScript on the Next.js framework. It is also styled with React and Tailwind CSS, this project emphasizes modern web technologies, animation, and 3D interactivity. The site is fully responsive and server-side rendered to ensure fast loading and a clean UI on any device.
+This website is deployed using Netlify, developed with TypeScript on the Next.js framework, and styled with React and Tailwind CSS. This project emphasizes modern web technologies, animation, and 3D interactivity. The site is fully responsive and server-side rendered to ensure fast loading and a clean UI on any device.
 
 ### 🛠️ Tech Stack
 
 ![Next JS](https://skillicons.dev/icons?i=nextjs) ![TailwindCSS](https://skillicons.dev/icons?i=tailwind) ![TypeScript](https://skillicons.dev/icons?i=ts) ![React](https://skillicons.dev/icons?i=react) ![Netlify](https://skillicons.dev/icons?i=netlify) ![Three js](https://skillicons.dev/icons?i=threejs)
 
 ## 🏗️ Website Structure
-- Header
-  - Name
-  - Location
-  - Profession
-  - Resume
-  - Gmail
-- About
-  - About myself, my Interests, Goals and Hobbies.
-- Experiences
-  - A timeline of my academic journey and leadership roles.
-- Tech Stacks
-  - My preferred technologies and tools for building performant, scalable applications.
-- Recent Projects
-  - A selection of my technical work, ranging from system architecture to frontend designs.
-- Achievements
-  - Recognition I received for academic excellence and technical contributions.
-- Socials
-  - Facebook
-  - Github
-  - Instagram
-- Footer
-  - Copyright
+▶️ Header
+- Name
+- Location
+- Profession
+- Resume
+- Gmail
+
+▶️ About
+- About myself, my Interests, Goals and Hobbies.
+
+▶️ Experiences
+- A timeline of my academic journey and leadership roles.
+
+▶️ Tech Stacks
+- My preferred technologies and tools for building performant, scalable applications.
+
+▶️ Recent Projects
+- A selection of my technical work, ranging from system architecture to frontend designs.
+
+▶️ Achievements
+- Recognition I received for academic excellence and technical contributions.
+
+▶️ Socials
+- Facebook
+- Github
+- Instagram
+
+▶️ Footer
+- Copyright
 
 ## 🌐 Socials
 
