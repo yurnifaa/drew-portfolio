@@ -21,7 +21,7 @@ This portfolio was designed to be more than just a resume; it's a demonstration 
 
 ### 🛠️ Tech Stack
 
-![Next JS](https://skillicons.dev/icons?i=nextjs) ![TailwindCSS](https://skillicons.dev/icons?i=tailwind) ![TypeScript](https://skillicons.dev/icons?i=ts) ![React](https://skillicons.dev/icons?i=react) ![Netlify](https://skillicons.dev/icons?i=netlify) ![Framer](https://skillicons.dev/icons?i=framer) ![Three js](https://skillicons.dev/icons?i=threejs)
+![Next JS](https://skillicons.dev/icons?i=nextjs) ![TailwindCSS](https://skillicons.dev/icons?i=tailwind) ![TypeScript](https://skillicons.dev/icons?i=ts) ![React](https://skillicons.dev/icons?i=react) ![Netlify](https://skillicons.dev/icons?i=netlify) ![Three js](https://skillicons.dev/icons?i=threejs)
 
 ## 🏗️ Structure
 - Header
