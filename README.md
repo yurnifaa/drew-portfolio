@@ -2,18 +2,11 @@
 
 This is a personal portfolio built to showcase my journey as a developer into Full-Stack Development alongside my Computer Science studies as a 3rd year college student. This portfolio was designed to be more than just a resume; it's a demonstration of my technical capabilities when it comes to different technology stacks. Building this allowed me to bridge the gap between creative design and engineering, particularly in integrating complex 3D graphics into a performant React application.
 
-## 📑 Table of Contents
-
-- [Overview](#overview)
-- [Structure](#structure)
-- [Features](#features)
-- [Contact](#contact)
-- [Acknowledgements](#acknowledgements)
+![Portfolio Screenshot](./public/screenshot_1.png)
+![Portfolio Screenshot](./public/screenshot_2.png)
 
 ## 📖 Overview
 
-![Portfolio Screenshot](./public/screenshot_1.png)
-![Portfolio Screenshot](./public/screenshot_2.png)
 ### 🔴 Live Demo
 🔗 https://your-live-link-here.com
 
