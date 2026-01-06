@@ -36,9 +36,9 @@ This portfolio was designed to be more than just a resume; it's a demonstration 
   - A timeline of my academic journey and leadership roles.
 - Tech Stacks
   - My preferred technologies and tools for building performant, scalable applications.
-- Recent Projects\
+- Recent Projects
   - A selection of my technical work, ranging from system architecture to frontend designs.
-- Achievements\
+- Achievements
   - Recognition I received for academic excellence and technical contributions.
 - Socials
   - Facebook
