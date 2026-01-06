@@ -1,6 +1,6 @@
 # 👋 Jana Del Rosario | Portfolio
 
-This is an interactive personal portfolio website built to showcase my work as a Full-Stack Developer and Computer Science student. Developed with TypeScript on the Next.js framework and styled with Tailwind CSS, this project emphasizes modern web technologies amd 3D interactivity. The site is fully responsive and server-side rendered to ensure fast loading and a clean UI on any device.
+This is a personal portfolio built to showcase my journey as a developer into Full-Stack Development alongside my Computer Science studies as a college student. This portfolio was designed to be more than just a resume; it's a demonstration of my technical capabilities when it comes to different technology stacks. Building this allowed me to bridge the gap between creative design and engineering, particularly in integrating complex 3D graphics into a performant React application.
 
 ## 📑 Table of Contents
 
@@ -17,13 +17,13 @@ This is an interactive personal portfolio website built to showcase my work as a
 ### 🔴 Live Demo
 🔗 https://your-live-link-here.com
 
-This portfolio was designed to be more than just a resume; it's a demonstration of my technical capabilities. Building this allowed me to bridge the gap between creative design and engineering, particularly in integrating complex 3D graphics into a performant React application.
+This website is deployed using Netlify and developed with TypeScript on the Next.js framework. It is also styled with React and Tailwind CSS, this project emphasizes modern web technologies, animation, and 3D interactivity. The site is fully responsive and server-side rendered to ensure fast loading and a clean UI on any device.
 
 ### 🛠️ Tech Stack
 
 ![Next JS](https://skillicons.dev/icons?i=nextjs) ![TailwindCSS](https://skillicons.dev/icons?i=tailwind) ![TypeScript](https://skillicons.dev/icons?i=ts) ![React](https://skillicons.dev/icons?i=react) ![Netlify](https://skillicons.dev/icons?i=netlify) ![Three js](https://skillicons.dev/icons?i=threejs)
 
-## 🏗️ Structure
+## 🏗️ Website Structure
 - Header
   - Name
   - Location
