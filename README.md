@@ -7,7 +7,7 @@ This is a personal portfolio built to showcase my journey as a developer into Fu
 
 ## 📖 Overview
 
-### 🔴 Live Demo [![Netlify Status](https://api.netlify.com/api/v1/badges/30ef424a-f5d5-4759-a6ff-a3b727cbe61a/deploy-status)](https://app.netlify.com/projects/janadelrosario/deploys)
+### 🔴 Live Demo [![Netlify Status](https://api.netlify.com/api/v1/badges/bb557113-e911-460c-a250-933d30cddcfc/deploy-status)](https://app.netlify.com/projects/janadelrosario/deploys)
 🔗 https://your-live-link-here.com
 
 This website is deployed using Netlify, developed with TypeScript on the Next.js framework, and styled with React and Tailwind CSS. This project emphasizes modern web technologies, animation, and 3D interactivity. It is fully responsive and server-side rendered to ensure fast loading and a clean UI on any device. Building this allowed me to bridge the gap between creative design and engineering, particularly in integrating complex 3D graphics into a performant React application.
