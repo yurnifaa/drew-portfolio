@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { JetBrains_Mono } from "next/font/google";
 import Footer from "@/components/Footer";
 import DitherWrapper from "@/components/DitherWrapper";
-import Maintenance from "@/components/Maintenance"; // Import the new component
+import Maintenance from "@/components/Maintenance";
 import "./globals.css";
 
 const jetbrainsMono = JetBrains_Mono({
@@ -22,21 +22,18 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  // 1. THE SWITCH: Check Vercel Environment Variable
-  // We compare the string because env vars are always strings
+  // The Switch
   const isMaintenanceMode = process.env.MAINTENANCE_MODE === "true";
 
   return (
     <html lang="en" className="dark">
-      <body className={`${jetbrainsMono.className} antialiased relative`}>
+      <body className={`${jetbrainsMono.className} antialiased relative bg-zinc-950`}>
         
-        {/* 2. CONDITIONAL RENDERING */}
         {isMaintenanceMode ? (
-          // IF TRUE: Show ONLY Maintenance. 
-          // The 'children' (your portfolio) are never rendered to the DOM.
+          // IF TRUE: Only show the maintenance screen
           <Maintenance />
         ) : (
-          // IF FALSE: Show the Portfolio normally
+          // IF FALSE: Show the website normally
           <>
             <div className="fixed inset-0 -z-10 w-full h-full">
               <DitherWrapper
@@ -51,7 +48,6 @@ export default function RootLayout({
                 waveSpeed={0.03}
               />
             </div>
-
             {children}
             <Footer />
           </>
