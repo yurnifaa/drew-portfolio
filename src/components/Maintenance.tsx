@@ -52,7 +52,7 @@ const Maintenance = () => {
         />
       </div>
 
-      <div className="absolute bottom-8 text-red-500 text-[10px] font-bold uppercase tracking-widest">
+      <div className="absolute bottom-8 text-red-500 text-sm font-bold">
         &copy; {new Date().getFullYear()} Jana Del Rosario. All rights reserved.
       </div>
     </main>
