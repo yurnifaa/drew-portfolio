@@ -9,11 +9,11 @@ This is a personal portfolio built to showcase my journey as a developer into Fu
 ### 🔴 Live Demo
 🔗 [https://janadelrosario.vercel.app](https://janadelrosario.vercel.app)
 
-This website is deployed using Netlify, developed with TypeScript on the Next.js framework, and styled with React and Tailwind CSS. This project emphasizes modern web technologies, animation, and 3D interactivity. It is fully responsive and server-side rendered to ensure fast loading and a clean UI on any device. Building this allowed me to bridge the gap between creative design and engineering, particularly in integrating complex 3D graphics into a performant React application.
+This website is deployed using Vercel, developed with TypeScript on the Next.js framework, and styled with React and Tailwind CSS. This project emphasizes modern web technologies, animation, and 3D interactivity. It is fully responsive and server-side rendered to ensure fast loading and a clean UI on any device. Building this allowed me to bridge the gap between creative design and engineering, particularly in integrating complex 3D graphics into a performant React application.
 
 ### 🛠️ Tech Stack
 
-![Netlify](https://skillicons.dev/icons?i=netlify) ![TypeScript](https://skillicons.dev/icons?i=ts) ![Next JS](https://skillicons.dev/icons?i=nextjs) ![React](https://skillicons.dev/icons?i=react) ![TailwindCSS](https://skillicons.dev/icons?i=tailwind) ![Three js](https://skillicons.dev/icons?i=threejs)
+![Netlify](https://skillicons.dev/icons?i=vercel) ![TypeScript](https://skillicons.dev/icons?i=ts) ![Next JS](https://skillicons.dev/icons?i=nextjs) ![React](https://skillicons.dev/icons?i=react) ![TailwindCSS](https://skillicons.dev/icons?i=tailwind) ![Three js](https://skillicons.dev/icons?i=threejs)
 
 ## 🏗️ Website Structure
 ▶️ Header
