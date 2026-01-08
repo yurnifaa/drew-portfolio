@@ -4,10 +4,10 @@ import { Mail, AlertOctagon } from "lucide-react";
 
 const Maintenance = () => {
   return (
-    <main className="flex flex-col items-center justify-center min-h-screen text-center p-6 space-y-8 backdrop-blur-[2px]">
+    <main className="flex flex-col items-center justify-center min-h-screen bg-zinc-950 text-center p-6 space-y-8">
       
       {/* Status Message */}
-      <div className="space-y-4 max-w-lg animate-in fade-in zoom-in duration-500 bg-black/40 p-8 rounded-3xl border border-white/5 backdrop-blur-md">
+      <div className="space-y-4 max-w-lg animate-in fade-in zoom-in duration-500">
         <div className="flex justify-center mb-6">
           <AlertOctagon size={64} className="text-red-500 animate-pulse" strokeWidth={1.5} />
         </div>
@@ -22,51 +22,56 @@ const Maintenance = () => {
         </p>
       </div>
 
+      <div className="w-full max-w-50 h-px bg-zinc-800" />
+
       {/* Contact Links */}
       <div className="flex flex-col gap-3 w-full max-w-sm">
-        <p className="text-xs font-bold text-red-500 uppercase tracking-widest mb-2 shadow-black drop-shadow-md">
+        <p className="text-xs font-bold text-red-500 uppercase tracking-widest mb-2">
           Contact Me
         </p>
 
+        {/* Facebook */}
         <MaintenanceLink
           href="https://www.facebook.com/yurnifaa"
           icon={<Image src="/icons/fb.png" width={20} height={20} alt="Facebook" />}
           label="Message on Facebook"
         />
 
+        {/* Instagram */}
         <MaintenanceLink
           href="https://www.instagram.com/yurnifaa"
           icon={<Image src="/icons/instagram2.png" width={20} height={20} alt="Instagram" />}
-          label="Message on Instagram"
+          label="DM on Instagram"
         />
 
+        {/* Gmail */}
         <MaintenanceLink
           href="mailto:delrosariojana9@gmail.com"
           icon={<Mail size={20} className="text-zinc-300" />}
           label="Send an Email"
         />
       </div>
-      
-      <div className="absolute bottom-8 text-red-500 text-[10px] text-bold uppercase tracking-widest font-semibold">
+
+      <div className="absolute bottom-8 text-red-500 text-[10px] font-bold uppercase tracking-widest">
         &copy; {new Date().getFullYear()} Jana Del Rosario. All rights reserved.
       </div>
     </main>
   );
 };
 
-// Helper Component
+// Helper Component for consistent buttons
 function MaintenanceLink({ href, icon, label }: { href: string; icon: React.ReactNode; label: string }) {
   return (
     <a 
       href={href} 
       target="_blank" 
       rel="noopener noreferrer" 
-      className="flex items-center gap-4 bg-black/60 hover:bg-red-950/30 border border-white/10 hover:border-red-500/50 transition-all duration-300 px-4 py-3 rounded-xl group backdrop-blur-md"
+      className="flex items-center gap-4 bg-zinc-900/50 hover:bg-zinc-800 border border-zinc-800 hover:border-red-500/30 transition-all duration-300 px-4 py-3 rounded-xl group"
     >
       <div className="grayscale group-hover:grayscale-0 transition-all duration-300">
         {icon}
       </div>
-      <span className="text-sm font-medium text-zinc-300 group-hover:text-white">
+      <span className="text-sm font-medium text-zinc-400 group-hover:text-white">
         {label}
       </span>
     </a>
