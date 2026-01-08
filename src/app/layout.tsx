@@ -27,27 +27,29 @@ export default function RootLayout({
 
   return (
     <html lang="en" className="dark">
-      <body className={`${jetbrainsMono.className} antialiased relative bg-zinc-950`}>
+      <body className={`${jetbrainsMono.className} antialiased relative`}>
         
+        <div className="fixed inset-0 -z-10 w-full h-full">
+          <DitherWrapper
+            waveColor={[0.584, 0.176, 0.176]} // Your specific red color
+            disableAnimation={false}
+            enableMouseInteraction={true}
+            mouseRadius={0.7}
+            colorNum={5}
+            pixelSize={2}
+            waveAmplitude={0.4}
+            waveFrequency={3}
+            waveSpeed={0.03}
+          />
+        </div>
+
+        {/* CONDITIONAL CONTENT */}
         {isMaintenanceMode ? (
-          // IF TRUE: Only show the maintenance screen
+          // IF TRUE: Show Maintenance
           <Maintenance />
         ) : (
-          // IF FALSE: Show the website normally
+          // IF FALSE: Show Portfolio
           <>
-            <div className="fixed inset-0 -z-10 w-full h-full">
-              <DitherWrapper
-                waveColor={[0.584, 0.176, 0.176]}
-                disableAnimation={false}
-                enableMouseInteraction={true}
-                mouseRadius={0.7}
-                colorNum={5}
-                pixelSize={2}
-                waveAmplitude={0.4}
-                waveFrequency={3}
-                waveSpeed={0.03}
-              />
-            </div>
             {children}
             <Footer />
           </>
