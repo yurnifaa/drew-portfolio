@@ -15,7 +15,7 @@ Building this allowed me to bridge the gap between creative design and engineeri
 
 ### 🛠️ Tech Stack
 
-![Netlify](https://skillicons.dev/icons?i=vercel) ![TypeScript](https://skillicons.dev/icons?i=ts) ![Next JS](https://skillicons.dev/icons?i=nextjs) ![React](https://skillicons.dev/icons?i=react) ![TailwindCSS](https://skillicons.dev/icons?i=tailwind) ![Three js](https://skillicons.dev/icons?i=threejs)
+![Vercel](https://skillicons.dev/icons?i=vercel) ![TypeScript](https://skillicons.dev/icons?i=ts) ![Next JS](https://skillicons.dev/icons?i=nextjs) ![React](https://skillicons.dev/icons?i=react) ![TailwindCSS](https://skillicons.dev/icons?i=tailwind) ![Three js](https://skillicons.dev/icons?i=threejs)
 
 ## 🏗️ Website Structure
 ▶️ Header
