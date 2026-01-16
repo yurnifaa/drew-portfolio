@@ -18,7 +18,7 @@ const Maintenance = () => {
         
         <p className="text-zinc-400 text-sm md:text-base leading-relaxed">
           Jana Del Rosario&apos;s Portfolio is currently under maintenance. 
-          She&apos;s am currently updating my projects and documentation. Please check back later.
+          She&apos;s currently updating my projects and documentation. Please check back later.
         </p>
       </div>
 
