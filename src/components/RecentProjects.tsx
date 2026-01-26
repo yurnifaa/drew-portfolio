@@ -23,7 +23,7 @@ export default function RecentProjects() {
         />
         <ProjectCard
           title="SeaStack | Programming Language"
-          description="A C-inspired programming language with an oceanic twist, built from scratch for automata theory and formal languages."
+          description="A C-inspired programming language with an oceanic-pirate twist, built from scratch for compiler designs and automata theory and formal languages."
           link="https://github.com/yurnifaa/SeaStack"
           iconPath="/icons/SeaStack.png"
         />

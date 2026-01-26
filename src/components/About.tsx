@@ -15,7 +15,7 @@ export default function About() {
           I am currently applying these skills to real-world scenarios, such as developing a Barangay Information Management System to streamline community record-keeping. Its goal is to bridge complex theoretical concepts with functional applications that solve immediate problems.
         </p>
         <p>
-          Lately, Ive been diving deeper into the intersection of full-stack development, data analytics, and thesis writing. As I advance in my studies, I am focused on integrating these emerging technologies to create smarter, data-driven software architectures.
+          Lately, Ive been diving deeper into the intersection of full-stack development, data analytics, and thesis writing. As I advance in my studies, I am focused on integrating these emerging technologies to create smarter, data-driven software architectures!
         </p>
       </div>
     </section>

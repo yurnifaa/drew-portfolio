@@ -7,7 +7,7 @@ const experiences = [
     year: "2027",
   },
   {
-    title: "Junior Officers",
+    title: "Externals Junior Officers",
     organization: "PLM College of Information Systems and Technology Management - Student Council",
     year: "2025",
   },
@@ -17,7 +17,7 @@ const experiences = [
     year: "2024",
   },
   {
-    title: "PLM DOST Scholars",
+    title: "PLM DOST Scholars Member",
     organization: "Pamantasan ng Lungsod ng Maynila",
     year: "2023",
   },

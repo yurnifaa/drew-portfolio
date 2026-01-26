@@ -16,14 +16,14 @@ export default function TechStack() {
           icon={<img src="https://skillicons.dev/icons?i=css" width={16} height={16} alt="CSS" />} />
           <TechBadge name="JavaScript" link="https://developer.mozilla.org/en-US/docs/Web/JavaScript" 
           icon={<img src="https://skillicons.dev/icons?i=javascript" width={16} height={16} alt="JavaScript" />} />
-          <TechBadge name="React" link="https://react.dev" 
-          icon={<img src="https://skillicons.dev/icons?i=react" width={16} height={16} alt="React" />} />
           <TechBadge name="Next.js" link="https://nextjs.org" 
           icon={<img src="https://skillicons.dev/icons?i=nextjs" width={16} height={16} alt="Next.js" />} />
           <TechBadge name="Tailwind CSS" link="https://tailwindcss.com" 
           icon={<img src="https://skillicons.dev/icons?i=tailwind" width={16} height={16} alt="Tailwind CSS" />} />
           <TechBadge name="TypeScript" link="https://www.typescriptlang.org" 
           icon={<img src="https://skillicons.dev/icons?i=typescript" width={16} height={16} alt="TypeScript" />} />
+          <TechBadge name="React" link="https://react.dev" 
+          icon={<img src="https://skillicons.dev/icons?i=react" width={16} height={16} alt="React" />} />
           <TechBadge name="Vite" link="https://vitejs.dev" 
           icon={<img src="https://skillicons.dev/icons?i=vite" width={16} height={16} alt="Vite" />} />
           <TechBadge name="Styled Components" link="https://styled-components.com" 
@@ -31,8 +31,8 @@ export default function TechStack() {
         </TechCategory>
         
         <TechCategory title="Backend">
-          <TechBadge name="Node.js" link="https://nodejs.org" 
-          icon={<img src="https://skillicons.dev/icons?i=nodejs" width={16} height={16} alt="Node.js" />} />
+          {/* <TechBadge name="Node.js" link="https://nodejs.org" 
+          icon={<img src="https://skillicons.dev/icons?i=nodejs" width={16} height={16} alt="Node.js" />} /> */}
           <TechBadge name="Python" link="https://www.python.org" 
           icon={<img src="https://skillicons.dev/icons?i=python" width={16} height={16} alt="Python" />} />
           <TechBadge name="Java" link="https://www.java.com" 
@@ -47,8 +47,8 @@ export default function TechStack() {
           icon={<img src="https://skillicons.dev/icons?i=cpp" width={16} height={16} alt="C/C++" />} />
           <TechBadge name="Ruby" link="https://www.ruby-lang.org" 
           icon={<img src="https://skillicons.dev/icons?i=ruby" width={16} height={16} alt="Ruby" />} />
-          <TechBadge name="Lua" link="https://www.lua.org" 
-          icon={<img src="https://skillicons.dev/icons?i=lua" width={16} height={16} alt="Lua" />} />
+          {/* <TechBadge name="Lua" link="https://www.lua.org" 
+          icon={<img src="https://skillicons.dev/icons?i=lua" width={16} height={16} alt="Lua" />} /> */}
         </TechCategory>
 
         <TechCategory title="Developer Tools">
@@ -68,8 +68,6 @@ export default function TechStack() {
           <TechBadge name="Figma" link="https://www.figma.com" 
           icon={<img src="https://skillicons.dev/icons?i=figma" width={16} height={16} alt="Figma" />} />
           <TechBadge name="Canva" link="https://www.canva.com" />
-          <TechBadge name="WordPress" link="https://wordpress.org" 
-          icon={<img src="https://skillicons.dev/icons?i=wordpress" width={16} height={16} alt="WordPress" />} />
           <TechBadge name="Arduino Uno" link="https://www.arduino.cc" 
           icon={<img src="https://skillicons.dev/icons?i=arduino" width={16} height={16} alt="Arduino Uno" />} />
           <TechBadge name="Notion" link="https://www.notion.com/product/try-ai-meeting-notes" 

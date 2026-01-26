@@ -9,7 +9,7 @@ export default function Header() {
       
       <div className="flex items-start gap-6 drop-shadow-lg/70">
         <Image 
-          src="/icons/Manon.jpg" 
+          src="/icons/image.png" 
           alt="Profile Picture" 
           width={150} 
           height={150}

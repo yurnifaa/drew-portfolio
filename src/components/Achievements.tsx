@@ -10,11 +10,11 @@ export default function Achievements() {
       <div className="space-y-4">
         <AchievementItem
           title="CSS National Certificate Level II"
-          description="TESDA Scholarship Passer (2025)"
+          description="TESDA Scholarship Passer (2026)"
         />
         <AchievementItem
-          title="Computer Science Dean's Lister"
-          description="Pamantasan ng Lungsod ng Maynila (2026)"
+          title="College of Information Systems and Technology Management Dean's Lister"
+          description="Pamantasan ng Lungsod ng Maynila (2025 - 2026)"
         />
         <AchievementItem
           title="Computer Science Academic Achiever"
