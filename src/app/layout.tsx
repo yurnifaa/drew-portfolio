@@ -3,6 +3,7 @@ import { JetBrains_Mono } from "next/font/google";
 import Footer from "@/components/Footer";
 import DitherWrapper from "@/components/DitherWrapper";
 import Maintenance from "@/components/Maintenance";
+import { Analytics } from "@vercel/analytics/next"
 import "./globals.css";
 
 const jetbrainsMono = JetBrains_Mono({
@@ -51,6 +52,7 @@ export default function RootLayout({
           // IF FALSE: Show Portfolio
           <>
             {children}
+            <Analytics />
             <Footer />
           </>
         )}
