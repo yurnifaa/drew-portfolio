@@ -18,13 +18,13 @@ export default function RecentProjects() {
         <ProjectCard
           title="STA. MESA 587 CONNECT"
           description="A centralized Barangay Information Management System that automates and consolidates the current manual processes of Barangay 587, Sta. Mesa, Manila. The system encompasses both the admin and user side."
-          link="https://587connect-hero.vercel.app/"
+          link="https://587-connect.vercel.app"
           iconPath="/icons/SmartBrgy.png"
         />
         <ProjectCard
           title="SeaStack | Programming Language"
           description="A C-inspired programming language with an oceanic-pirate twist, built from scratch for compiler designs and automata theory and formal languages."
-          link="https://github.com/yurnifaa/SeaStack"
+          link="https://seastack-v2.vercel.app"
           iconPath="/icons/SeaStack.png"
         />
       </div>
