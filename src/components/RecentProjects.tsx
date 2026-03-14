@@ -16,7 +16,7 @@ export default function RecentProjects() {
           iconPath="/icons/SmartQueue.png"
         />
         <ProjectCard
-          title="STA. MESA 587 CONNECT"
+          title="Barangay 587 Connect"
           description="A centralized Barangay Information Management System that automates and consolidates the current manual processes of Barangay 587, Sta. Mesa, Manila. The system encompasses both the admin and user side."
           link="https://587-connect.vercel.app"
           iconPath="/icons/SmartBrgy.png"
