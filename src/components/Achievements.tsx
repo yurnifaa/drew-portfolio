@@ -4,7 +4,7 @@ export default function Achievements() {
   return (
     <section className="bg-zinc-900 p-6 rounded-2xl border border-zinc-800 drop-shadow-xl/60">
       <div className="flex items-center gap-3 mb-6">
-        <Trophy size={18} strokeWidth={1.5} className="text-red-500/70" />
+        <Trophy size={20} strokeWidth={2.5} className="text-red-500/70" />
         <h2 className="text-xl text-red-500 font-black">Achievements</h2>
       </div>
       <div className="space-y-4">

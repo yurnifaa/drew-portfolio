@@ -32,7 +32,7 @@ export default function Experience() {
   return (
     <section className="bg-zinc-900 p-6 rounded-2xl border border-zinc-800 h-full drop-shadow-xl/60 flex flex-col">
       <div className="flex items-center gap-3 mb-6 shrink-0">
-        <Briefcase size={18} strokeWidth={1.5} className="text-red-500/70" />
+        <Briefcase size={20} strokeWidth={2.5} className="text-red-500/70" />
         <h2 className="text-xl text-red-500 font-black">Experience</h2>
       </div>
 

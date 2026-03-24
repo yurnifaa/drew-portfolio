@@ -5,13 +5,14 @@ import Reveal from "@/components/Reveal";
 const About = dynamic(() => import("@/components/About"));
 const Experience = dynamic(() => import("@/components/Experience"));
 const TechStack = dynamic(() => import("@/components/TechStack"));
+const WorkSamples = dynamic(() => import("@/components/WorkSamples"));
 const RecentProjects = dynamic(() => import("@/components/RecentProjects"));
 const Achievements = dynamic(() => import("@/components/Achievements"));
 const Socials = dynamic(() => import("@/components/Socials"));
 
 export default function Home() {
   return (
-    <main className="min-h-screen w-full overflow-x-hidden p-4 md:p-8 max-w-5xl mx-auto space-y-8 md:space-y-12">
+    <main className="min-h-screen w-full overflow-x-hidden p-4 md:p-8 max-w-5xl mx-auto space-y-8 md:space-y-8">
       
       {/* Header section */}
       <Reveal>
@@ -38,8 +39,14 @@ export default function Home() {
 
       {/* TechStack */}
       <Reveal delay={0.1}>
-        <div className="py-4">
+        <div className="py-2">
             <TechStack />
+        </div>
+      </Reveal>
+
+      <Reveal delay={0.15}>
+        <div className="w-full">
+            <WorkSamples />
         </div>
       </Reveal>
 

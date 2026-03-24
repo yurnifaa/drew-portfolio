@@ -5,7 +5,7 @@ export default function Socials() {
   return (
     <section className="bg-zinc-900 p-6 rounded-2xl border border-zinc-800 drop-shadow-xl/60">
       <div className="flex items-center gap-4 mb-6">
-        <Link size={16} strokeWidth={1.5} className="text-red-500/70" />
+        <Link size={20} strokeWidth={2.5} className="text-red-500/70" />
         <h2 className="text-xl text-red-500 font-black">Let&apos;s Connect!</h2>
       </div>
 
