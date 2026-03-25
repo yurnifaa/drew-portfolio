@@ -5,10 +5,10 @@ import Image from "next/image";
 import { Image as ImageIcon, ChevronLeft, ChevronRight, X } from "lucide-react";
 
 const projects = [
-  { id: 1, title: "Barangay 587 Connect", role: "Resident & Admin Web App", image: "/icons/ws1.png" },
-  { id: 2, title: "HariKnows", role: "AI Integrated Helpdesk Portal", image: "/icons/ws2.png" },
-  { id: 3, title: "SeaStack", role: "Programming Language", image: "/icons/ws3.png" },
-  { id: 4, title: "IR Alcohol Dispenser", role: "Arduino Final Project", image: "/icons/ws4.png" },
+  { id: 1, title: "Barangay 587 Connect", role: "Resident & Admin Based Web App", image: "/icons/ws1.png" },
+  { id: 2, title: "HariKnows", role: "AI Integrated Helpdesk Portal for the PLM - OUR", image: "/icons/ws2.png" },
+  { id: 3, title: "SeaStack", role: "Custom Programming Language", image: "/icons/ws3.png" },
+  { id: 4, title: "Tapat Mo, Linis Ko!", role: "an Automatic Alcohol Dispenser", image: "/icons/ws4.png" },
   { id: 5, title: "Simple As Possible Computer #1", role: "Hardware Programming", image: "/icons/ws5.png" },
 ];
 
