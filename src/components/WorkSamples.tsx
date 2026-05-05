@@ -10,6 +10,7 @@ const projects = [
   { id: 3, title: "SeaStack", role: "Custom Programming Language", image: "/icons/ws3.png" },
   { id: 4, title: "Tapat Mo, Linis Ko!", role: "an Automatic Alcohol Dispenser", image: "/icons/ws4.png" },
   { id: 5, title: "Simple As Possible Computer #1", role: "Hardware Programming", image: "/icons/ws5.png" },
+  { id: 6, title: "22nd Gift for my love", role: "Simple Web App Design", image: "/icons/ws6.png" },
 ];
 
 export default function WorkSamples() {
