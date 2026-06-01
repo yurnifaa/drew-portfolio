@@ -44,26 +44,31 @@ export default function Home() {
         </div>
       </Reveal>
 
+      {/* WorkSamples */}
       <Reveal delay={0.15}>
         <div className="w-full">
             <WorkSamples />
         </div>
       </Reveal>
 
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-8 w-full">
-        <Reveal delay={0.2}>
+      {/* RecentProjects */}
+      <Reveal delay={0.2}>
+        <div className="w-full">
           <RecentProjects />
+        </div>
+      </Reveal>
+
+      {/* Achievements and Socials */}
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-8 w-full">
+        <Reveal delay={0.3}>
+          <Achievements />
         </Reveal>
         
-        <div className="flex flex-col gap-6 w-full">
-          <Reveal delay={0.3}>
-            <Achievements />
-          </Reveal>
-          <Reveal delay={0.4}>
-            <Socials />
-          </Reveal>
-        </div>
+        <Reveal delay={0.4}>
+          <Socials />
+        </Reveal>
       </div>
+      
     </main>
   );
 }

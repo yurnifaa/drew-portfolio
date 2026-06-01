@@ -119,7 +119,7 @@ export default function WorkSamples() {
         {/* Restored original header styling */}
         <div className="flex items-center gap-3 mb-8 shrink-0 relative z-10">
           <ImageIcon size={20} strokeWidth={2.5} className="text-red-500/70" />
-          <h2 className="text-xl text-red-500 font-black">Some of my work!</h2>
+          <h2 className="text-xl text-red-500 font-black">Featured Works</h2>
         </div>
 
         <div 
