@@ -6,22 +6,6 @@ import { LayoutPanelLeft, ExternalLink, ArrowRight, X, ChevronLeft, ChevronRight
 
 const projects = [
   {
-    id: "smart-queue",
-    title: "Smart Multi-Institute Queuing System",
-    description: "A Web-based platform developed to replace manual queuing methods in multiple institutions.",
-    longDescription: "The Smart and Digital Multi-Institute Queuing System is an advanced, web-based platform developed to replace conventional, manual queuing methods commonly utilized in government and educational institutions. A conversational AI assistant is integrated into the system to assist applicants throughout the entire process, making the queuing process faster, clearer, and more organized.",
-    link: "https://github.com/IJMPLM/Smart-Multi-Institute-Queuing-System",
-    iconPath: "/icons/SmartQueue.png",
-    images: ["/RecentProjects/rp1.png", "/RecentProjects/rp2.png", "/RecentProjects/rp3.png"], 
-    techStack: ["PostgreSQL", "Redis", "React", "Next.js", "Tailwind CSS"],
-    keyFeatures: [
-      "Secure, LAN-based star topology architecture for offline reliability and continuous data flow",
-      "Multi-device accessibility via mobile QR scans, desktop portals, and on-site kiosks",
-      "AI-assisted form completion and guidance for all applicants",
-      "Real-time queue tracking and status monitoring without requiring physical waiting"
-    ]
-  },
-  {
     id: "brgy-587",
     title: "Barangay 587 Connect",
     description: "A centralized Barangay Information Management System for Barangay 587, Sta. Mesa, Manila.",
@@ -44,13 +28,46 @@ const projects = [
     longDescription: "SeaStack is a high-level programming language designed to combine structured programming principles with a thematic and engaging syntax inspired by the ocean voyager theme. It takes its foundation from the C language, adapting familiar constructs such as functions, loops, conditionals, and structures while introducing an oceanic twist to make coding both intuitive and enjoyable.",
     link: "https://seastack-v2.vercel.app",
     iconPath: "/icons/SeaStack.png",
-    images: ["/icons/ws3.png"],
+    images: ["/icons/ws3.png", "/RecentProjects/rps (1).png", "/RecentProjects/rps (2).png", "/RecentProjects/rps (3).png"],
     techStack: ["TypeScript", "Python", "Flask", "Next.js", "Tailwind CSS"],
     keyFeatures: [
       "Write with custom syntax highlighting",
       "Manage code with native .sea file support",
       "Analyze transitions via a viewable lexical table",
       "Debug easily using the integrated output console"
+    ]
+  },
+    {
+    id: "hariknows",
+    title: "HariKnows",
+    description: "An Ai-Integrated Online Registrar Helpdesk System For Universities In The Philippines.",
+    longDescription: "HariKnows provides registrar guidance, student request tracking, and account management for the Office of the University Registrar. The system separates guest guidance from account-aware student tools and registrar staff actions.",
+    link: "https://github.com/IJMPLM/HariKnows",
+    iconPath: "/icons/Hariknows.png",
+    images: ["/RecentProjects/rph (0).png", "/RecentProjects/rph (1).png", "/RecentProjects/rph (2).png", "/RecentProjects/rph (3).png", 
+      "/RecentProjects/rph (4).png", "/RecentProjects/rph (5).png", "/RecentProjects/rph (6).png", "/RecentProjects/rph (7).png"],
+    techStack: ["C#", "TypeScript", "Next.js", "Tailwind CSS"],
+    keyFeatures: [
+      "AI-powered chatbot for 24/7 registrar guidance",
+      "Live tracking timeline for document requests",
+      "Automated batch CSV processing for admin data",
+      "Dynamic, college-tailored FAQ knowledge base"
+    ]
+  },
+  {
+    id: "smart-queue",
+    title: "Smart Multi-Institute Queuing System",
+    description: "A Web-based platform developed to replace manual queuing methods in multiple institutions.",
+    longDescription: "The Smart and Digital Multi-Institute Queuing System is an advanced, web-based platform developed to replace conventional, manual queuing methods commonly utilized in government and educational institutions. A conversational AI assistant is integrated into the system to assist applicants throughout the entire process, making the queuing process faster, clearer, and more organized.",
+    link: "https://github.com/IJMPLM/Smart-Multi-Institute-Queuing-System",
+    iconPath: "/icons/SmartQueue.png",
+    images: ["/RecentProjects/rp1.png", "/RecentProjects/rp2.png", "/RecentProjects/rp3.png"], 
+    techStack: ["PostgreSQL", "Redis", "React", "Next.js", "Tailwind CSS"],
+    keyFeatures: [
+      "Secure, LAN-based star topology architecture for offline reliability and continuous data flow",
+      "Multi-device accessibility via mobile QR scans, desktop portals, and on-site kiosks",
+      "AI-assisted form completion and guidance for all applicants",
+      "Real-time queue tracking and status monitoring without requiring physical waiting"
     ]
   }
 ];
