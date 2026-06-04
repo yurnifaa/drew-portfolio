@@ -32,7 +32,7 @@ export default function Header() {
               
             {/* Occupation */}
             <div className="flex items-center gap-3 text-[18px] text-red-500 font-black text-shadow-md">
-               <span>Full-Stack Developer / BSCS Student</span>
+               <span>Full-Stack Developer & BSCS Student</span>
             </div>
             
             {/* Buttons Row */}

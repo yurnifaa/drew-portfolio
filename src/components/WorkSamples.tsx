@@ -6,7 +6,7 @@ import { Image as ImageIcon, ChevronLeft, ChevronRight, X, Maximize2 } from "luc
 
 const projects = [
   { id: 1, title: "Barangay 587 Connect", role: "Resident & Admin Based Web App", image: "/icons/ws1.png" },
-  { id: 2, title: "HariKnows", role: "AI Integrated Helpdesk Portal for the PLM - OUR", image: "/icons/ws2.png" },
+  { id: 2, title: "HariKnows", role: "AI Integrated Helpdesk Portal", image: "/icons/ws2.png" },
   { id: 3, title: "SeaStack", role: "Custom Programming Language", image: "/icons/ws3.png" },
   { id: 4, title: "Tapat Mo, Linis Ko!", role: "An Automatic Alcohol Dispenser", image: "/icons/ws4.png" },
   { id: 5, title: "Simple As Possible Computer #1", role: "Hardware Programming", image: "/icons/ws5.png" },
@@ -110,13 +110,10 @@ export default function WorkSamples() {
 
   return (
     <>
-      {/* Restored the original outer section styling but kept 'relative' for the inner glow effect */}
       <section className="bg-zinc-900 p-6 rounded-2xl border border-zinc-800 drop-shadow-xl/60 flex flex-col w-full overflow-hidden relative">
         
-        {/* Background Ambient Glow */}
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-3/4 h-3/4 bg-red-500/10 blur-[100px] pointer-events-none rounded-full" />
 
-        {/* Restored original header styling */}
         <div className="flex items-center gap-3 mb-8 shrink-0 relative z-10">
           <ImageIcon size={20} strokeWidth={2.5} className="text-red-500/70" />
           <h2 className="text-xl text-red-500 font-black">Featured Works</h2>
@@ -181,12 +178,11 @@ export default function WorkSamples() {
         </div>
 
         <div className="flex flex-col items-center mt-6 relative z-10">
-          <div className="text-center min-h-[80px] flex flex-col justify-center">
-            {/* Kept the enhanced title typography as it styles the internal carousel elements, not the uniform card headers */}
-            <h3 className="text-2xl font-bold bg-gradient-to-br from-white to-zinc-400 bg-clip-text text-transparent transition-opacity duration-300">
+          <div className="text-center min-h-20 flex flex-col justify-center">
+            <h3 className="text-lg md:text-xl font-black bg-linear-to-br from-white to-zinc-400 bg-clip-text text-transparent transition-opacity duration-300">
               {projects[currentIndex].title}
             </h3>
-            <p className="text-sm font-semibold text-red-500/90 uppercase tracking-[0.15em] mt-2 transition-opacity duration-300">
+            <p className="text-sm font-semibold text-red-500/90 transition-opacity duration-300">
               {projects[currentIndex].role}
             </p>
           </div>
@@ -211,11 +207,11 @@ export default function WorkSamples() {
       {/* Lightbox Modal Overlay */}
       {expandedImage && (
         <div 
-          className="fixed inset-0 z-[100] flex items-center justify-center bg-zinc-950/95 backdrop-blur-xl p-4 md:p-8 transition-opacity"
+          className="fixed inset-0 z-100 flex items-center justify-center bg-zinc-950/95 backdrop-blur-xl p-4 md:p-8 transition-opacity"
           onClick={() => setExpandedImage(null)} 
         >
           <button 
-            className="absolute top-6 right-6 md:top-10 md:right-10 text-zinc-400 hover:text-red-500 bg-zinc-900 hover:bg-zinc-800 border border-zinc-800 p-3 rounded-full transition-all z-[101] shadow-2xl hover:scale-110"
+            className="absolute top-6 right-6 md:top-10 md:right-10 text-zinc-400 hover:text-red-500 bg-zinc-900 hover:bg-zinc-800 border border-zinc-800 p-3 rounded-full transition-all z-101 shadow-2xl hover:scale-110"
             onClick={() => setExpandedImage(null)}
             aria-label="Close image"
           >
@@ -223,7 +219,7 @@ export default function WorkSamples() {
           </button>
 
           <div 
-            className="relative w-full max-w-7xl aspect-[16/9] rounded-2xl overflow-hidden shadow-[0_0_100px_rgba(0,0,0,0.5)] border border-zinc-800/50"
+            className="relative w-full max-w-7xl aspect-video rounded-2xl overflow-hidden shadow-[0_0_100px_rgba(0,0,0,0.5)] border border-zinc-800/50"
             onClick={(e) => e.stopPropagation()} 
           >
             <Image
