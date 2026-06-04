@@ -43,18 +43,18 @@ export default function Home() {
             <TechStack />
         </div>
       </Reveal>
-
-      {/* WorkSamples */}
-      <Reveal delay={0.15}>
-        <div className="w-full">
-            <WorkSamples />
-        </div>
-      </Reveal>
-
+      
       {/* RecentProjects */}
       <Reveal delay={0.2}>
         <div className="w-full">
           <RecentProjects />
+        </div>
+      </Reveal>
+
+      {/* Featured Works */}
+      <Reveal delay={0.15}>
+        <div className="w-full">
+            <WorkSamples />
         </div>
       </Reveal>
 
