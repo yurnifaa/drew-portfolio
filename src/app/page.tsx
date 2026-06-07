@@ -1,6 +1,7 @@
 import dynamic from 'next/dynamic';
 import Header from "@/components/Header";
 import Reveal from "@/components/Reveal";
+import Greetings from '@/components/Greetings';
 
 const About = dynamic(() => import("@/components/About"));
 const Experience = dynamic(() => import("@/components/Experience"));
@@ -17,6 +18,13 @@ export default function Home() {
       {/* Header section */}
       <Reveal>
         <Header />
+      </Reveal>
+
+      {/* Greetings Section */}
+      <Reveal delay={0.05}>
+        <div className="w-full flex justify-center lg:justify-start">
+          <Greetings />
+        </div>
       </Reveal>
       
       <div className="grid grid-cols-1 lg:grid-cols-5 gap-6 md:gap-8 w-full">
