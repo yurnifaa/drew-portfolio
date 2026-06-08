@@ -2,23 +2,25 @@
 
 import { useState, useEffect } from 'react';
 
+// "Hello,"
 const HELLO_PATTERN = [
   "000000000000000000000000000000000000000000000",
-  "000000040004044344040000040000004340040000000",
-  "000000040004040000040000040000040004040000000",
-  "000000044444044420040000040000040004040000000",
-  "000000040004040000040000040000040004000000000",
-  "000000040004044444044444044344004440040000000",
-  "000000000000000000000000000000000000000000000"
+  "000000004000404434404000040000044400000000000",
+  "000000004000404000004000040000400040000000000",
+  "000000004444404442004000040000400040000000000",
+  "000000004000404000004000040000400040000000000",
+  "000000004000404444404444044440044400040000000",
+  "000000000000000000000000000000000000400000000" 
 ];
 
+// "World!"
 const WELCOME_PATTERN = [
   "000000000000000000000000000000000000000000000",
-  "004000404434404000000444000444004404404434400",
-  "004000404000004000004000404000404040404000000",
-  "004040404442004000004000004000404000404442000",
-  "004404404000004000004000404000404000404000000",
-  "004000404444404444400444000444004000404444400",
+  "000000004000400444004440040000444004000000000",
+  "000000004000404000404004040000400404000000000",
+  "000000004040404000404440040000400404000000000",
+  "000000004040404000404020040000400400000000000", 
+  "000000000404000444004004044440444004000000000",
   "000000000000000000000000000000000000000000000"
 ];
 
@@ -36,43 +38,44 @@ export default function Greetings() {
   useEffect(() => {
     const interval = setInterval(() => {
       setActivePattern(prev => prev === HELLO_PATTERN ? WELCOME_PATTERN : HELLO_PATTERN);
-    }, 10000);
+    }, 8000);
 
     return () => clearInterval(interval);
   }, []);
 
   return (
-    <section className="bg-zinc-900 p-5 rounded-2xl border border-zinc-800 drop-shadow-xl/60 w-full flex justify-center">
-      <div className="flex flex-col gap-2">
+    <section className="bg-zinc-900 p-5 rounded-2xl border border-zinc-800 drop-shadow-xl/60 w-full flex flex-col justify-center overflow-hidden">
+      
+      <div className="w-full overflow-x-auto pb-2 [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]">
         
         <div 
-          className="grid gap-1" 
+          className="grid gap-0.5 sm:gap-1 min-w-max mx-auto" 
           style={{ gridTemplateColumns: 'repeat(45, minmax(0, 1fr))' }}
         >
           {activePattern.map((row, rowIndex) => 
             row.split('').map((cell, colIndex) => (
               <div
                 key={`${rowIndex}-${colIndex}`}
-                className={`w-3 h-3 sm:w-4 sm:h-4 rounded-sm transition-colors duration-500 ease-in-out ${COLOR_MAP[cell]}`}
+                className={`w-2 h-2 sm:w-3 sm:h-3 md:w-4 md:h-4 rounded-[1px] sm:rounded-sm transition-colors duration-500 ease-in-out ${COLOR_MAP[cell]}`}
                 style={{ transitionDelay: `${colIndex * 30}ms` }}
               />
             ))
           )}
         </div>
-
-        <div className="flex items-center justify-end gap-2 text-xs text-zinc-400 mt-1">
-          <span>Less</span>
-          <div className="flex gap-1">
-            <div className={`w-3 h-3 rounded-sm ${COLOR_MAP["0"]}`} />
-            <div className={`w-3 h-3 rounded-sm ${COLOR_MAP["1"]}`} />
-            <div className={`w-3 h-3 rounded-sm ${COLOR_MAP["2"]}`} />
-            <div className={`w-3 h-3 rounded-sm ${COLOR_MAP["3"]}`} />
-            <div className={`w-3 h-3 rounded-sm ${COLOR_MAP["4"]}`} />
-          </div>
-          <span>More</span>
-        </div>
-        
       </div>
+
+      <div className="flex items-center justify-end gap-2 text-xs text-zinc-400 mt-2">
+        <span>Less</span>
+        <div className="flex gap-1">
+          <div className={`w-2 h-2 sm:w-3 sm:h-3 rounded-[1px] sm:rounded-sm ${COLOR_MAP["0"]}`} />
+          <div className={`w-2 h-2 sm:w-3 sm:h-3 rounded-[1px] sm:rounded-sm ${COLOR_MAP["1"]}`} />
+          <div className={`w-2 h-2 sm:w-3 sm:h-3 rounded-[1px] sm:rounded-sm ${COLOR_MAP["2"]}`} />
+          <div className={`w-2 h-2 sm:w-3 sm:h-3 rounded-[1px] sm:rounded-sm ${COLOR_MAP["3"]}`} />
+          <div className={`w-2 h-2 sm:w-3 sm:h-3 rounded-[1px] sm:rounded-sm ${COLOR_MAP["4"]}`} />
+        </div>
+        <span>More</span>
+      </div>
+        
     </section>
   );
 }
