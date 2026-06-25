@@ -2,7 +2,7 @@ import { Briefcase } from "lucide-react";
 
 const experiences = [
     {
-    title: "Data EngineerIntern",
+    title: "Data Engineer Intern",
     organization: "Globe Telecom Inc.",
     year: "2026",
   },

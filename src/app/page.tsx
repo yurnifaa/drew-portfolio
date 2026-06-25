@@ -29,19 +29,19 @@ export default function Home() {
       
       <div className="grid grid-cols-1 lg:grid-cols-5 gap-6 md:gap-8 w-full">
         
-        {/* About Section */}
-        <div className="lg:col-span-3 w-full">
-          <Reveal delay={0.1}>
-            <About />
-          </Reveal>
-        </div>
+      {/* About Section */}
+            <div className="lg:col-span-3 w-full h-full"> 
+              <Reveal delay={0.1} className="h-full"> 
+                <About />
+              </Reveal>
+            </div>
 
-        {/* Experience Section */}
-        <div className="lg:col-span-2 w-full">
-          <Reveal delay={0.2}>
-            <Experience />
-          </Reveal>
-        </div>
+            {/* Experience Section */}
+            <div className="lg:col-span-2 w-full h-full">
+              <Reveal delay={0.2} className="h-full">
+                <Experience />
+              </Reveal>
+            </div>
         
       </div>
 
