@@ -11,6 +11,7 @@ const projects = [
   { id: 4, title: "Tapat Mo, Linis Ko!", role: "An Automatic Alcohol Dispenser", image: "/icons/ws4.png" },
   { id: 5, title: "Simple As Possible Computer #1", role: "Hardware Programming", image: "/icons/ws5.png" },
   { id: 6, title: "22nd Gift for my love", role: "Simple Web App Design", image: "/icons/ws6.png" },
+  { id: 7, title: "Globe Pathfinder Program", role: "Data Analyst Intern", image: "/icons/ws7.jpg" },
 ];
 
 export default function WorkSamples() {
