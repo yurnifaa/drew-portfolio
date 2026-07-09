@@ -17,8 +17,8 @@ export default function Achievements() {
           description="Pamantasan ng Lungsod ng Maynila (2023 - 2026)"
         />
         <AchievementItem
-          title="Republic Act No. 7687"
-          description="DOST Undergraduate Scholar (2023 - Present)"
+          title="DOST-SEI Undergraduate Scholar"
+          description="DOST-SEI Scholarship Program (2023 - Present)"
         />
         <AchievementItem
           title="With High Academic Honors"
