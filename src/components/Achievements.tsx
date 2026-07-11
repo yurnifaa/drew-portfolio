@@ -10,7 +10,7 @@ export default function Achievements() {
       <div className="space-y-4">
         <AchievementItem
           title="College of Information Systems and Technology Management Dean's Lister"
-          description="Pamantasan ng Lungsod ng Maynila (2025 - 2026)"
+          description="Pamantasan ng Lungsod ng Maynila (2024 - 2026)"
         />
         <AchievementItem
           title="Computer Science Academic Achiever"
