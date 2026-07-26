@@ -8,10 +8,11 @@ const projects = [
   { id: 1, title: "Barangay 587 Connect", role: "Resident & Admin Based Web App", image: "/icons/ws1.png" },
   { id: 2, title: "HariKnows", role: "AI Integrated Helpdesk Portal", image: "/icons/ws2.png" },
   { id: 3, title: "SeaStack", role: "Custom Programming Language", image: "/icons/ws3.png" },
-  { id: 4, title: "Tapat Mo, Linis Ko!", role: "An Automatic Alcohol Dispenser", image: "/icons/ws4.png" },
-  { id: 5, title: "Simple As Possible Computer #1", role: "Hardware Programming", image: "/icons/ws5.png" },
-  { id: 6, title: "22nd Gift for my love", role: "Simple Web App Design", image: "/icons/ws6.png" },
-  { id: 7, title: "Globe Pathfinder Program", role: "Data Analyst Intern", image: "/icons/ws7.jpg" },
+  { id: 7, title: "Globe Pathfinder Program", role: "Data Engineer Intern", image: "/icons/ws7.jpg" },
+  { id: 8, title: "GCash Hackathon", role: "AI Skills Builder Challenger", image: "/icons/ws8.jpg" },
+  { id: 9, title: "AGSIP 2026", role: "Ayala Group Summer Internship Program", image: "/icons/ws9.jpg" },
+  { id: 10, title: "Skills Lab with Craft Mentors", role: "BPI's Data Scientist & Business Partnership Lead", image: "/icons/ws10.jpg" },
+  { id: 11, title: "Craft Trial: Practicing Soft Skills", role: "with Mystery Manila", image: "/icons/ws11.jpg" },
 ];
 
 export default function WorkSamples() {
