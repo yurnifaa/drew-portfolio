@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { JetBrains_Mono } from "next/font/google";
+import Script from "next/script";
 import Footer from "@/components/Footer";
 import DitherWrapper from "@/components/DitherWrapper";
 import Maintenance from "@/components/Maintenance";
@@ -27,12 +28,14 @@ export default function RootLayout({
   const isMaintenanceMode = process.env.MAINTENANCE_MODE === "true";
 
   return (
-    <html lang="en" className="dark">
+    <html lang="en" className="dark" suppressHydrationWarning>
       <body className={`${jetbrainsMono.className} antialiased relative`}>
-        
+        <Script id="theme-init" strategy="beforeInteractive">
+          {`try{if(localStorage.getItem('theme')==='light'){document.documentElement.classList.remove('dark')}}catch(e){}`}
+        </Script>
+
         <div className="fixed inset-0 -z-10 w-full h-full">
           <DitherWrapper
-            waveColor={[0.584, 0.176, 0.176]} // Your specific red color
             disableAnimation={false}
             enableMouseInteraction={true}
             mouseRadius={0.7}

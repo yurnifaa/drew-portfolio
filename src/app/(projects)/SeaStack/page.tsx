@@ -42,45 +42,45 @@ export default function ProjectPage() {
       {/* Top Navigation */}
       <Link 
         href="/" 
-        className="text-zinc-300 hover:text-zinc-100 text-sm md:text-base font-medium flex items-center gap-2 mb-6 md:mb-10 transition-colors w-fit group"
+        className="text-zinc-600 dark:text-zinc-300 hover:text-zinc-900 dark:hover:text-zinc-100 text-sm md:text-base font-medium flex items-center gap-2 mb-6 md:mb-10 transition-colors w-fit group"
       >
-        <ArrowLeft size={18} className="transform group-hover:-translate-x-1 transition-transform" /> 
+        <ArrowLeft size={18} className="transform group-hover:-translate-x-1 transition-transform" />
         Back to Portfolio
       </Link>
 
       {/* Main Content Container */}
-      <div className="w-full bg-[#0a0a0a] rounded-3xl border border-zinc-800 shadow-2xl flex flex-col lg:flex-row gap-8 lg:gap-12 p-6 md:p-10 lg:p-12 relative overflow-hidden">
+      <div className="w-full bg-white dark:bg-[#0a0a0a] rounded-3xl border border-zinc-200 dark:border-zinc-800 shadow-2xl flex flex-col lg:flex-row gap-8 lg:gap-12 p-6 md:p-10 lg:p-12 relative overflow-hidden">
         
         {/* Background Glow */}
         <div className="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none rounded-3xl z-0">
-          <div className="absolute -top-[20%] -left-[10%] w-[50%] h-[50%] bg-red-500/5 blur-[120px] rounded-full" />
+          <div className="absolute -top-[20%] -left-[10%] w-[50%] h-[50%] bg-black/5 dark:bg-red-500/5 blur-[120px] rounded-full" />
         </div>
 
         {/* Left Column: Info & Tech Stack */}
         <div className="flex-1 flex flex-col space-y-8 z-10">
           <div>
-            <h1 className="text-3xl md:text-3xl lg:text-3xl font-black text-white mb-4">
+            <h1 className="text-3xl md:text-3xl lg:text-3xl font-black text-zinc-900 dark:text-white mb-4">
               {projectData.title}
             </h1>
-            <h2 className="text-red-500 font-semibold text-sm md:text-base mb-6 tracking-wide text-justify">
+            <h2 className="text-black dark:text-red-500 font-semibold text-sm md:text-base mb-6 tracking-wide text-justify">
               {projectData.description}
             </h2>
-            <p className="text-zinc-400 leading-relaxed text-sm md:text-base text-justify">
+            <p className="text-zinc-500 dark:text-zinc-400 leading-relaxed text-sm md:text-base text-justify">
               {projectData.longDescription}
             </p>
           </div>
 
           {/* Technologies Used Grid */}
-          <div className="bg-zinc-900/50 border border-zinc-800/50 rounded-2xl p-5 md:p-6 shadow-inner">
+          <div className="bg-zinc-100/60 dark:bg-zinc-900/50 border border-zinc-200 dark:border-zinc-800/50 rounded-2xl p-5 md:p-6 shadow-inner">
             <div className="flex items-center gap-2 mb-4">
-              <Code2 size={18} className="text-red-500" />
-              <h3 className="text-xs md:text-sm font-bold text-zinc-200 uppercase tracking-wider">Technologies Used</h3>
+              <Code2 size={18} className="text-black dark:text-red-500" />
+              <h3 className="text-xs md:text-sm font-bold text-zinc-700 dark:text-zinc-200 uppercase tracking-wider">Technologies Used</h3>
             </div>
             <div className="flex flex-wrap gap-2.5">
               {projectData.techStack.map((tech, idx) => (
-                <span 
-                  key={idx} 
-                  className="bg-zinc-800/80 text-zinc-300 text-[11px] md:text-xs font-medium px-3 py-1.5 rounded-full border border-zinc-700/80 shadow-sm"
+                <span
+                  key={idx}
+                  className="bg-zinc-100 dark:bg-zinc-800/80 text-zinc-600 dark:text-zinc-300 text-[11px] md:text-xs font-medium px-3 py-1.5 rounded-full border border-zinc-200 dark:border-zinc-700/80 shadow-sm"
                 >
                   {tech}
                 </span>
@@ -94,15 +94,15 @@ export default function ProjectPage() {
               href={projectData.link} 
               target="_blank" 
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-red-500 hover:bg-red-800 transition-colors px-4 py-3 rounded-lg text-[14px] text-black font-black drop-shadow-md w-fit"
+              className="inline-flex items-center gap-2 bg-black hover:bg-zinc-800 dark:bg-red-500 dark:hover:bg-red-800 transition-colors px-4 py-3 rounded-lg text-[14px] text-white dark:text-black font-black drop-shadow-none dark:drop-shadow-md w-fit"
             >
               <ExternalLink size={18} /> SeaStack
             </a>
-            <a 
-              href="https://github.com/yurnifaa/SeaStack-v2" 
-              target="_blank" 
+            <a
+              href="https://github.com/yurnifaa/SeaStack-v2"
+              target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-zinc-800/80 hover:bg-zinc-900/80 transition-colors px-4 py-3 rounded-lg border border-zinc-700/80 shadow-sm text-[14px] text-zinc-300 hover:text-zinc-400 font-black drop-shadow-md w-fit"
+              className="inline-flex items-center gap-2 bg-zinc-100 dark:bg-zinc-800/80 hover:bg-zinc-200 dark:hover:bg-zinc-900/80 transition-colors px-4 py-3 rounded-lg border border-zinc-200 dark:border-zinc-700/80 shadow-sm text-[14px] text-zinc-600 dark:text-zinc-300 hover:text-zinc-700 dark:hover:text-zinc-400 font-black drop-shadow-none dark:drop-shadow-md w-fit"
             >
               <ExternalLink size={18} /> View Repository
             </a>
@@ -113,7 +113,7 @@ export default function ProjectPage() {
         <div className="flex-[1.2] flex flex-col gap-6 lg:gap-8 z-10">
           
           {/* Image Carousel */}
-          <div className="relative w-full aspect-16/10 md:aspect-video bg-zinc-950 rounded-2xl border border-zinc-800 overflow-hidden group shadow-xl">
+          <div className="relative w-full aspect-16/10 md:aspect-video bg-zinc-100 dark:bg-zinc-950 rounded-2xl border border-zinc-200 dark:border-zinc-800 overflow-hidden group shadow-xl">
             <Image
               src={projectData.images[imageIndex]}
               alt={`${projectData.title} screenshot ${imageIndex + 1}`}
@@ -147,7 +147,7 @@ export default function ProjectPage() {
                   key={idx}
                   onClick={() => setImageIndex(idx)}
                   className={`h-1.5 rounded-full transition-all duration-300 ${
-                    idx === imageIndex ? 'w-6 bg-red-500 shadow-[0_0_8px_rgba(239,68,68,0.8)]' : 'w-1.5 bg-white/50 hover:bg-white/80'
+                    idx === imageIndex ? 'w-6 bg-black dark:bg-red-500 shadow-none dark:shadow-[0_0_8px_rgba(239,68,68,0.8)]' : 'w-1.5 bg-white/50 hover:bg-white/80'
                   }`}
                   aria-label={`Go to image ${idx + 1}`}
                 />
@@ -156,15 +156,15 @@ export default function ProjectPage() {
           </div>
 
           {/* Key Features List */}
-          <div className="bg-zinc-900/50 border border-zinc-800/50 rounded-2xl p-6 lg:p-8 flex-1 shadow-inner">
+          <div className="bg-zinc-100/60 dark:bg-zinc-900/50 border border-zinc-200 dark:border-zinc-800/50 rounded-2xl p-6 lg:p-8 flex-1 shadow-inner">
             <div className="flex items-center gap-2.5 mb-5 md:mb-6">
-              <Sparkles size={18} className="text-red-500" />
-              <h3 className="text-xs md:text-sm font-bold text-zinc-200 uppercase tracking-wider">Key Features</h3>
+              <Sparkles size={18} className="text-black dark:text-red-500" />
+              <h3 className="text-xs md:text-sm font-bold text-zinc-700 dark:text-zinc-200 uppercase tracking-wider">Key Features</h3>
             </div>
             <ul className="space-y-3.5 md:space-y-4">
               {projectData.keyFeatures.map((feature, idx) => (
-                <li key={idx} className="flex items-start gap-3 md:gap-4 text-zinc-400 text-sm md:text-[15px] leading-relaxed">
-                  <div className="mt-1.5 w-1.5 h-1.5 rounded-full bg-red-500/80 shrink-0 shadow-[0_0_5px_rgba(239,68,68,0.5)]" />
+                <li key={idx} className="flex items-start gap-3 md:gap-4 text-zinc-500 dark:text-zinc-400 text-sm md:text-[15px] leading-relaxed">
+                  <div className="mt-1.5 w-1.5 h-1.5 rounded-full bg-black/80 dark:bg-red-500/80 shrink-0 shadow-none dark:shadow-[0_0_5px_rgba(239,68,68,0.5)]" />
                   <span>{feature}</span>
                 </li>
               ))}
