@@ -75,48 +75,48 @@ const projects = [
 
 export default function RecentProjects() {
   return (
-    <section className="bg-zinc-900 p-5 md:p-6 rounded-2xl border border-zinc-800 drop-shadow-xl/60 w-full">
+    <section className="bg-white dark:bg-zinc-900 p-5 md:p-6 rounded-2xl border border-zinc-200 dark:border-zinc-800 drop-shadow-none dark:drop-shadow-xl/60 w-full">
       <div className="flex items-center gap-3 mb-6">
-        <LayoutPanelLeft size={20} strokeWidth={2.5} className="text-red-500/70" />
-        <h2 className="text-xl text-red-500 font-black">Recent Projects</h2>
+        <LayoutPanelLeft size={20} strokeWidth={2.5} className="text-black/70 dark:text-red-500/70" />
+        <h2 className="text-xl text-black dark:text-red-500 font-black">Recent Projects</h2>
       </div>
-      
+
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 md:gap-5">
         {projects.map((project) => (
-          <div 
+          <div
             key={project.id}
-            className="flex flex-col group p-4 md:p-5 bg-zinc-800/40 hover:bg-zinc-800 rounded-2xl transition-all duration-300 border border-zinc-800 hover:border-zinc-700 shadow-lg"
+            className="flex flex-col group p-4 md:p-5 bg-zinc-100/60 dark:bg-zinc-800/40 hover:bg-zinc-100 dark:hover:bg-zinc-800 rounded-2xl transition-all duration-300 border border-zinc-200 dark:border-zinc-800 hover:border-zinc-300 dark:hover:border-zinc-700 shadow-lg"
           >
             <div className="flex items-start gap-4 mb-3">
-              <Image 
-                src={project.iconPath} 
-                alt={project.title} 
-                width={40} 
-                height={40} 
-                className="rounded-lg shrink-0 object-cover drop-shadow-lg/40 bg-zinc-900"
+              <Image
+                src={project.iconPath}
+                alt={project.title}
+                width={40}
+                height={40}
+                className="rounded-lg shrink-0 object-cover drop-shadow-none dark:drop-shadow-lg/40 bg-zinc-100 dark:bg-zinc-900"
               />
               <div className="flex-1 min-w-0 pt-0.5">
-                <h3 className="font-bold text-[14px] md:text-[16px] text-zinc-100 leading-tight mb-1">{project.title}</h3>
+                <h3 className="font-bold text-[14px] md:text-[16px] text-zinc-800 dark:text-zinc-100 leading-tight mb-1">{project.title}</h3>
               </div>
             </div>
-            
-            <p className="text-[13px] md:text-[12px] text-zinc-400 leading-relaxed grow mb-5 line-clamp-3 text-justify">
+
+            <p className="text-[13px] md:text-[12px] text-zinc-500 dark:text-zinc-400 leading-relaxed grow mb-5 line-clamp-3 text-justify">
               {project.description}
             </p>
 
-            <div className="flex items-center justify-between mt-auto pt-3 border-t border-zinc-800/80">
-              <Link 
+            <div className="flex items-center justify-between mt-auto pt-3 border-t border-zinc-200 dark:border-zinc-800/80">
+              <Link
                 href={`/${project.id}`}
-                className="text-[13px] font-medium text-red-500 hover:text-red-400 flex items-center gap-1.5 transition-colors group/btn"
+                className="text-[13px] font-medium text-black dark:text-red-500 hover:text-zinc-700 dark:hover:text-red-400 flex items-center gap-1.5 transition-colors group/btn"
               >
-                Learn More 
+                Learn More
                 <ArrowRight size={14} className="transform group-hover/btn:translate-x-1 transition-transform" />
               </Link>
-              <a 
-                href={project.link} 
-                target="_blank" 
+              <a
+                href={project.link}
+                target="_blank"
                 rel="noopener noreferrer"
-                className="text-zinc-500 hover:text-zinc-300 transition-colors p-1.5 hover:bg-zinc-700/50 rounded-full"
+                className="text-zinc-500 hover:text-zinc-700 dark:hover:text-zinc-300 transition-colors p-1.5 hover:bg-zinc-200 dark:hover:bg-zinc-700/50 rounded-full"
                 title="Visit Live Project"
               >
                 <ExternalLink size={16} />

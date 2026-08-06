@@ -112,13 +112,13 @@ export default function WorkSamples() {
 
   return (
     <>
-      <section className="bg-zinc-900 p-6 rounded-2xl border border-zinc-800 drop-shadow-xl/60 flex flex-col w-full overflow-hidden relative">
-        
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-3/4 h-3/4 bg-red-500/10 blur-[100px] pointer-events-none rounded-full" />
+      <section className="bg-white dark:bg-zinc-900 p-6 rounded-2xl border border-zinc-200 dark:border-zinc-800 drop-shadow-none dark:drop-shadow-xl/60 flex flex-col w-full overflow-hidden relative">
+
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-3/4 h-3/4 bg-black/5 dark:bg-red-500/10 blur-[100px] pointer-events-none rounded-full" />
 
         <div className="flex items-center gap-3 mb-8 shrink-0 relative z-10">
-          <ImageIcon size={20} strokeWidth={2.5} className="text-red-500/70" />
-          <h2 className="text-xl text-red-500 font-black">Featured Works</h2>
+          <ImageIcon size={20} strokeWidth={2.5} className="text-black/70 dark:text-red-500/70" />
+          <h2 className="text-xl text-black dark:text-red-500 font-black">Featured Works</h2>
         </div>
 
         <div 
@@ -133,9 +133,9 @@ export default function WorkSamples() {
               return (
                 <div
                   key={project.id}
-                  className={`group rounded-2xl overflow-hidden cursor-pointer bg-zinc-800 relative transition-all duration-300 ${
-                    isCenter 
-                      ? 'shadow-[0_20px_50px_rgba(0,0,0,0.5)] ring-1 ring-zinc-700 hover:ring-red-500/50' 
+                  className={`group rounded-2xl overflow-hidden cursor-pointer bg-zinc-100 dark:bg-zinc-800 relative transition-all duration-300 ${
+                    isCenter
+                      ? 'shadow-[0_20px_50px_rgba(0,0,0,0.5)] ring-1 ring-zinc-300 dark:ring-zinc-700 hover:ring-black/40 dark:hover:ring-red-500/50'
                       : 'shadow-lg'
                   }`}
                   style={getCardStyle(i)}
@@ -181,10 +181,10 @@ export default function WorkSamples() {
 
         <div className="flex flex-col items-center mt-6 relative z-10">
           <div className="text-center min-h-20 flex flex-col justify-center">
-            <h3 className="text-lg md:text-xl font-black bg-linear-to-br from-white to-zinc-400 bg-clip-text text-transparent transition-opacity duration-300">
+            <h3 className="text-lg md:text-xl font-black bg-linear-to-br from-zinc-900 to-zinc-600 dark:from-white dark:to-zinc-400 bg-clip-text text-transparent transition-opacity duration-300">
               {projects[currentIndex].title}
             </h3>
-            <p className="text-sm font-semibold text-red-500/90 transition-opacity duration-300">
+            <p className="text-sm font-semibold text-black/80 dark:text-red-500/90 transition-opacity duration-300">
               {projects[currentIndex].role}
             </p>
           </div>
@@ -196,8 +196,8 @@ export default function WorkSamples() {
                 onClick={() => updateCarousel(i)}
                 className={`h-2 rounded-full transition-all duration-500 ${
                   i === currentIndex
-                    ? "w-10 bg-red-500 shadow-[0_0_15px_rgba(239,68,68,0.6)]"
-                    : "w-2 bg-zinc-700 hover:bg-zinc-500"
+                    ? "w-10 bg-black dark:bg-red-500 shadow-none dark:shadow-[0_0_15px_rgba(239,68,68,0.6)]"
+                    : "w-2 bg-zinc-300 dark:bg-zinc-700 hover:bg-zinc-400 dark:hover:bg-zinc-500"
                 }`}
                 aria-label={`Go to slide ${i + 1}`}
               />

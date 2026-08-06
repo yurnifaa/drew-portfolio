@@ -2,10 +2,10 @@ import { Layers } from "lucide-react";
 
 export default function TechStack() {
   return (
-    <section className="bg-zinc-900 p-6 md:p-8 rounded-2xl border border-zinc-800 drop-shadow-xl/60 w-full h-full">
+    <section className="bg-white dark:bg-zinc-900 p-6 md:p-8 rounded-2xl border border-zinc-200 dark:border-zinc-800 drop-shadow-none dark:drop-shadow-xl/60 w-full h-full">
       <div className="flex items-center gap-3 mb-4">
-        <Layers size={20} strokeWidth={2.5} className="text-red-500/70" />
-        <h2 className="text-xl text-red-500 font-black">Tech Stack</h2>
+        <Layers size={20} strokeWidth={2.5} className="text-black/70 dark:text-red-500/70" />
+        <h2 className="text-xl text-black dark:text-red-500 font-black">Tech Stack</h2>
       </div>
       
       <div className="space-y-6">
@@ -50,7 +50,7 @@ export default function TechStack() {
 function TechCategory({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <div>
-      <h3 className="text-[14px] font-bold mb-2 text-zinc-200">{title}</h3>
+      <h3 className="text-[14px] font-bold mb-2 text-zinc-700 dark:text-zinc-200">{title}</h3>
       <div className="flex flex-wrap gap-2">
         {children}
       </div>
@@ -64,9 +64,9 @@ function TechBadge({ name, link }: { name: string; link: string }) {
       href={link} 
       target="_blank" 
       rel="noopener noreferrer" 
-      className="group bg-zinc-800/80 hover:bg-red-500/10 border border-zinc-700/50 hover:border-red-500/50 transition-all duration-300 px-3 py-1 rounded-lg cursor-pointer drop-shadow-md/20"
+      className="group bg-zinc-100 dark:bg-zinc-800/80 hover:bg-zinc-200 dark:hover:bg-red-500/10 border border-zinc-200 dark:border-zinc-700/50 hover:border-black/50 dark:hover:border-red-500/50 transition-all duration-300 px-3 py-1 rounded-lg cursor-pointer drop-shadow-none dark:drop-shadow-md/20"
     >
-      <span className="text-[13px] font-medium text-zinc-300 group-hover:text-red-500 transition-colors duration-300">
+      <span className="text-[13px] font-medium text-zinc-600 dark:text-zinc-300 group-hover:text-black dark:group-hover:text-red-500 transition-colors duration-300">
         {name}
       </span>
     </a>  

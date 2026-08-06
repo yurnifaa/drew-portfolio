@@ -2,10 +2,10 @@ import { Trophy, BadgeCheck } from "lucide-react";
 
 export default function Achievements() {
   return (
-    <section className="bg-zinc-900 p-6 rounded-2xl border border-zinc-800 drop-shadow-xl/60">
+    <section className="bg-white dark:bg-zinc-900 p-6 rounded-2xl border border-zinc-200 dark:border-zinc-800 drop-shadow-none dark:drop-shadow-xl/60">
       <div className="flex items-center gap-3 mb-6">
-        <Trophy size={20} strokeWidth={2.5} className="text-red-500/70" />
-        <h2 className="text-xl text-red-500 font-black">Achievements</h2>
+        <Trophy size={20} strokeWidth={2.5} className="text-black/70 dark:text-red-500/70" />
+        <h2 className="text-xl text-black dark:text-red-500 font-black">Achievements</h2>
       </div>
       <div className="space-y-4">
         <AchievementItem
@@ -32,10 +32,10 @@ export default function Achievements() {
 function AchievementItem({ title, description }: { title: string; description: string }) {
   return (
     <div className="flex items-start gap-3">
-      <BadgeCheck size={18} className="text-red-500/70 shrink-0 mt-0.5" />
+      <BadgeCheck size={18} className="text-black/70 dark:text-red-500/70 shrink-0 mt-0.5" />
       <div>
         <h3 className="font-bold text-[15px]">{title}</h3>
-        <p className="text-[12px] text-red-400/80">{description}</p>
+        <p className="text-[12px] text-zinc-600 dark:text-red-400/80">{description}</p>
       </div>
     </div>
   );
