@@ -3,10 +3,7 @@
 import { useState, useEffect, useCallback } from "react";
 import Image from "next/image";
 import { Image as ImageIcon, ChevronLeft, ChevronRight, X, Maximize2 } from "lucide-react";
-<<<<<<< HEAD
-=======
 import { Spotlight, SpotLightItem } from "@/components/ui/spotlight";
->>>>>>> bd7cb4db741e5b568a283ea89f4f3c19c5417a5c
 
 const projects = [
   { id: 1, title: "Barangay 587 Connect", role: "Resident & Admin Based Web App", image: "/icons/ws1.png" },
@@ -116,13 +113,9 @@ export default function WorkSamples() {
 
   return (
     <>
-<<<<<<< HEAD
-      <section className="bg-white dark:bg-zinc-900 p-6 rounded-2xl border border-zinc-200 dark:border-zinc-800 drop-shadow-none dark:drop-shadow-xl/60 flex flex-col w-full overflow-hidden relative">
-=======
       <section className="bg-white/60 dark:bg-zinc-900/80 backdrop-blur-md rounded-2xl border border-zinc-200 dark:border-zinc-800 shadow-lg drop-shadow-none dark:drop-shadow-xl/60 w-full overflow-hidden relative">
       <Spotlight ProximitySpotlight>
       <SpotLightItem className="flex flex-col p-6">
->>>>>>> bd7cb4db741e5b568a283ea89f4f3c19c5417a5c
 
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-3/4 h-3/4 bg-black/5 dark:bg-red-500/10 blur-[100px] pointer-events-none rounded-full" />
 
@@ -175,25 +168,15 @@ export default function WorkSamples() {
 
           <button
             onClick={prevSlide}
-<<<<<<< HEAD
-            className="absolute left-0 sm:left-4 top-1/2 -translate-y-1/2 z-20 bg-zinc-900/80 hover:bg-red-500 text-zinc-400 hover:text-white border border-zinc-700 hover:border-red-500 p-3 rounded-full backdrop-blur-md transition-all duration-300 shadow-xl"
-=======
             className="absolute left-0 sm:left-4 top-1/2 -translate-y-1/2 z-20 bg-zinc-900/80 hover:bg-zinc-800 dark:hover:bg-red-500 text-zinc-400 hover:text-white border border-zinc-700 hover:border-zinc-800 dark:hover:border-red-500 p-3 rounded-full backdrop-blur-md transition-all duration-300 shadow-xl"
->>>>>>> bd7cb4db741e5b568a283ea89f4f3c19c5417a5c
             aria-label="Previous slide"
           >
             <ChevronLeft size={24} />
           </button>
-<<<<<<< HEAD
-          <button
-            onClick={nextSlide}
-            className="absolute right-0 sm:right-4 top-1/2 -translate-y-1/2 z-20 bg-zinc-900/80 hover:bg-red-500 text-zinc-400 hover:text-white border border-zinc-700 hover:border-red-500 p-3 rounded-full backdrop-blur-md transition-all duration-300 shadow-xl"
-=======
 
           <button
             onClick={nextSlide}
             className="absolute right-0 sm:right-4 top-1/2 -translate-y-1/2 z-20 bg-zinc-900/80 hover:bg-zinc-800 dark:hover:bg-red-500 text-zinc-400 hover:text-white border border-zinc-700 hover:border-zinc-800 dark:hover:border-red-500 p-3 rounded-full backdrop-blur-md transition-all duration-300 shadow-xl"
->>>>>>> bd7cb4db741e5b568a283ea89f4f3c19c5417a5c
             aria-label="Next slide"
           >
             <ChevronRight size={24} />
@@ -225,11 +208,8 @@ export default function WorkSamples() {
             ))}
           </div>
         </div>
-<<<<<<< HEAD
-=======
       </SpotLightItem>
       </Spotlight>
->>>>>>> bd7cb4db741e5b568a283ea89f4f3c19c5417a5c
       </section>
 
       {/* Lightbox Modal Overlay */}

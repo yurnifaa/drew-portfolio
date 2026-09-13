@@ -1,10 +1,4 @@
 import { Layers } from "lucide-react";
-<<<<<<< HEAD
-
-export default function TechStack() {
-  return (
-    <section className="bg-white dark:bg-zinc-900 p-6 md:p-8 rounded-2xl border border-zinc-200 dark:border-zinc-800 drop-shadow-none dark:drop-shadow-xl/60 w-full h-full">
-=======
 import { Spotlight, SpotLightItem } from "@/components/ui/spotlight";
 
 export default function TechStack() {
@@ -12,7 +6,6 @@ export default function TechStack() {
     <section className="bg-white/60 dark:bg-zinc-900/80 backdrop-blur-md rounded-2xl border border-zinc-200 dark:border-zinc-800 shadow-lg drop-shadow-none dark:drop-shadow-xl/60 w-full h-full overflow-hidden">
       <Spotlight ProximitySpotlight>
       <SpotLightItem className="p-6 md:p-8">
->>>>>>> bd7cb4db741e5b568a283ea89f4f3c19c5417a5c
       <div className="flex items-center gap-3 mb-4">
         <Layers size={20} strokeWidth={2.5} className="text-black/70 dark:text-red-500/70" />
         <h2 className="text-xl text-black dark:text-red-500 font-black">Tech Stack</h2>
@@ -53,11 +46,8 @@ export default function TechStack() {
           <TechBadge name="Netlify" link="https://www.netlify.com" />
         </TechCategory>
       </div>
-<<<<<<< HEAD
-=======
       </SpotLightItem>
       </Spotlight>
->>>>>>> bd7cb4db741e5b568a283ea89f4f3c19c5417a5c
     </section>
   );
 }

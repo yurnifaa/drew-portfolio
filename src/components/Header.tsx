@@ -1,14 +1,6 @@
 /* src/components/Header.tsx */
 import Link from "next/link";
 import Image from "next/image";
-<<<<<<< HEAD
-import { MapPin, FileText, BadgeCheck, Mail } from "lucide-react";
-import ThemeToggle from "./ThemeToggle";
-
-export default function Header() {
-  return (
-    <header className="bg-white dark:bg-zinc-900 p-6 md:p-8 rounded-2xl border border-zinc-200 dark:border-zinc-800 drop-shadow-none dark:drop-shadow-xl/60">
-=======
 import { MapPin, BadgeCheck } from "lucide-react";
 import { Spotlight, SpotLightItem } from "@/components/ui/spotlight";
 
@@ -17,7 +9,6 @@ export default function Header() {
     <header id="header" className="bg-white/60 dark:bg-zinc-900/80 backdrop-blur-md rounded-2xl border border-zinc-200 dark:border-zinc-800 shadow-lg drop-shadow-none dark:drop-shadow-xl/60 scroll-mt-24 overflow-hidden">
       <Spotlight ProximitySpotlight>
       <SpotLightItem className="p-6 md:p-8">
->>>>>>> bd7cb4db741e5b568a283ea89f4f3c19c5417a5c
       <div className="flex flex-col md:flex-row items-start gap-6 md:gap-8 drop-shadow-none dark:drop-shadow-lg/70">
         <div className="relative w-37.5 h-37.5 shrink-0 rounded-xl overflow-hidden border border-zinc-200 dark:border-zinc-800 group">
           
@@ -58,21 +49,6 @@ export default function Header() {
                  Full-Stack Developer
               </div>
             </div>
-<<<<<<< HEAD
-
-            {/* Buttons Row */}
-            <div className="flex flex-wrap gap-3 shrink-0 lg:pt-1">
-              <a
-                href="mailto:delrosariojana9@gmail.com"
-                className="flex items-center gap-2 bg-black hover:bg-zinc-800 dark:bg-red-500 dark:hover:bg-red-700 transition-colors px-4 py-2 rounded-lg text-sm text-white dark:text-black font-bold drop-shadow-none dark:drop-shadow-md"
-              >
-                <Mail size={16} />
-                <span>Send Email</span>
-              </a>
-              <ThemeToggle />
-            </div>
-=======
->>>>>>> bd7cb4db741e5b568a283ea89f4f3c19c5417a5c
           </div>
 
           {/* About Text */}
@@ -87,11 +63,8 @@ export default function Header() {
 
         </div>
       </div>
-<<<<<<< HEAD
-=======
       </SpotLightItem>
       </Spotlight>
->>>>>>> bd7cb4db741e5b568a283ea89f4f3c19c5417a5c
     </header>
   );
 }
