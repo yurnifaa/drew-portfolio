@@ -4,6 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, ExternalLink, ChevronLeft, ChevronRight, Code2, Sparkles } from "lucide-react";
+import { Spotlight, SpotLightItem } from "@/components/ui/spotlight";
 
 const projectData = {
   title: "AIVIN",
@@ -48,8 +49,15 @@ export default function ProjectPage() {
       </Link>
 
       {/* Main Content Container */}
+<<<<<<< HEAD
       <div className="w-full bg-white dark:bg-[#0a0a0a] rounded-3xl border border-zinc-200 dark:border-zinc-800 shadow-2xl flex flex-col lg:flex-row gap-8 lg:gap-12 p-6 md:p-10 lg:p-12 relative overflow-hidden">
         
+=======
+      <div className="w-full bg-white/60 dark:bg-zinc-900/80 backdrop-blur-md rounded-3xl border border-zinc-200 dark:border-zinc-800 shadow-2xl relative overflow-hidden">
+      <Spotlight ProximitySpotlight>
+      <SpotLightItem className="flex flex-col lg:flex-row gap-8 lg:gap-12 p-6 md:p-10 lg:p-12">
+
+>>>>>>> bd7cb4db741e5b568a283ea89f4f3c19c5417a5c
         {/* Background Glow */}
         <div className="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none rounded-3xl z-0">
           <div className="absolute -top-[20%] -left-[10%] w-[50%] h-[50%] bg-black/5 dark:bg-red-500/5 blur-[120px] rounded-full" />
@@ -161,8 +169,15 @@ export default function ProjectPage() {
               ))}
             </ul>
           </div>
+<<<<<<< HEAD
           
         </div>
+=======
+
+        </div>
+      </SpotLightItem>
+      </Spotlight>
+>>>>>>> bd7cb4db741e5b568a283ea89f4f3c19c5417a5c
       </div>
     </main>
   );

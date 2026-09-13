@@ -2,6 +2,10 @@
 
 import React from 'react';
 import { Award, ExternalLink } from 'lucide-react';
+<<<<<<< HEAD
+=======
+import { Spotlight, SpotLightItem } from "@/components/ui/spotlight";
+>>>>>>> bd7cb4db741e5b568a283ea89f4f3c19c5417a5c
 
 interface GoogleSkillBadge {
   id: string;
@@ -23,7 +27,13 @@ const BADGES: GoogleSkillBadge[] = [
 
 export default function GoogleBadges() {
   return (
+<<<<<<< HEAD
     <section className="bg-white dark:bg-zinc-900 p-6 rounded-2xl border border-zinc-200 dark:border-zinc-800 drop-shadow-none dark:drop-shadow-xl/60 w-full flex flex-col gap-5 overflow-hidden">
+=======
+    <section className="bg-white/60 dark:bg-zinc-900/80 backdrop-blur-md rounded-2xl border border-zinc-200 dark:border-zinc-800 shadow-lg drop-shadow-none dark:drop-shadow-xl/60 w-full overflow-hidden">
+      <Spotlight ProximitySpotlight>
+      <SpotLightItem className="flex flex-col gap-5 p-6">
+>>>>>>> bd7cb4db741e5b568a283ea89f4f3c19c5417a5c
 
       {/* Header Section */}
       <div className="flex items-center justify-between border-b border-zinc-200 dark:border-zinc-800/50 pb-3">
@@ -70,7 +80,13 @@ export default function GoogleBadges() {
           </a>
         ))}
       </div>
+<<<<<<< HEAD
         
+=======
+
+      </SpotLightItem>
+      </Spotlight>
+>>>>>>> bd7cb4db741e5b568a283ea89f4f3c19c5417a5c
     </section>
   );
 }

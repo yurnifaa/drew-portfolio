@@ -12,7 +12,7 @@ const Socials = dynamic(() => import("@/components/Socials"));
 
 export default function Home() {
   return (
-    <main className="min-h-screen w-full overflow-x-hidden p-4 md:p-8 max-w-5xl mx-auto space-y-6 md:space-y-8">
+    <main className="min-h-screen w-full overflow-x-hidden px-4 md:px-8 pt-24 md:pt-28 pb-4 md:pb-8 max-w-5xl mx-auto space-y-6 md:space-y-8">
       
       {/* Hero / Header section (Now containing your About text) */}
       <Reveal>

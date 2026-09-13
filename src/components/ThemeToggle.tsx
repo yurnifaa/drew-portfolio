@@ -63,7 +63,11 @@ export default function ThemeToggle() {
   return (
     <Around
       onClick={handleToggle}
+<<<<<<< HEAD
       className="text-3xl text-zinc-500 dark:text-zinc-100 hover:text-black dark:hover:text-red-500 transition-colors px-2 flex items-center"
+=======
+      className="text-2xl text-zinc-500 dark:text-zinc-100 hover:text-black dark:hover:text-red-500 transition-colors px-2 flex items-center"
+>>>>>>> bd7cb4db741e5b568a283ea89f4f3c19c5417a5c
     />
   );
 }
