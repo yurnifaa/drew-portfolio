@@ -11,21 +11,21 @@ export default function Header() {
       
       <div className="flex flex-col md:flex-row items-center md:items-start gap-6 md:gap-8 drop-shadow-none dark:drop-shadow-lg/70 transition-all duration-500 ease-in-out">
         
-        <div className="relative w-37.5 h-37.5 shrink-0 rounded-xl overflow-hidden border border-zinc-200 dark:border-zinc-800 group transition-all duration-500 ease-in-out cursor-pointer [-webkit-touch-callout:none]">
-          <Image 
-            src="/icons/pfp_2.jpg" 
-            alt="Jana Del Rosario" 
+        <div className="relative w-54 h-54 shrink-0 rounded-xl overflow-hidden border border-zinc-200 dark:border-zinc-800 group transition-all duration-500 ease-in-out cursor-pointer [-webkit-touch-callout:none]">
+          <Image
+            src="/icons/pfp_4.jpeg"
+            alt="Jana Del Rosario"
             fill
-            sizes="150px"
+            sizes="176px"
             priority
-            className="object-cover transition-all duration-500 group-hover:opacity-0 group-hover:scale-105 group-active:opacity-0 group-active:scale-105 select-none pointer-events-none"
+            className="object-cover scale-110 opacity-0 dark:scale-120 dark:opacity-100 transition-all duration-700 ease-out group-hover:opacity-100 group-hover:scale-125 group-hover:rotate-1 dark:group-hover:opacity-0 dark:group-hover:scale-125 dark:group-hover:rotate-1 group-active:opacity-100 group-active:scale-125 group-active:rotate-1 dark:group-active:opacity-0 dark:group-active:scale-125 dark:group-active:rotate-1 select-none pointer-events-none"
           />
-          <Image 
-            src="/icons/pfp_3.jpg" 
-            alt="Jana Del Rosario Alternative" 
+          <Image
+            src="/icons/pfp_5.jpeg"
+            alt="Jana Del Rosario_2"
             fill
-            sizes="150px"
-            className="object-cover opacity-0 transition-all duration-500 group-hover:opacity-100 group-hover:scale-105 group-active:opacity-100 group-active:scale-105 select-none pointer-events-none"
+            sizes="176px"
+            className="object-cover scale-120 opacity-100 dark:scale-110 dark:opacity-0 transition-all duration-700 ease-out group-hover:opacity-0 group-hover:scale-125 group-hover:rotate-1 dark:group-hover:opacity-100 dark:group-hover:scale-125 dark:group-hover:rotate-1 group-active:opacity-0 group-active:scale-125 group-active:rotate-1 dark:group-active:opacity-100 dark:group-active:scale-125 dark:group-active:rotate-1 select-none pointer-events-none"
           />
         </div>
         
@@ -34,9 +34,9 @@ export default function Header() {
             
             <div className="space-y-1 min-w-0 flex flex-col items-center md:items-start text-center md:text-left w-full transition-all duration-500 ease-in-out">
               
-              <h1 className="text-2xl md:text-3xl font-black text-zinc-900 dark:text-white flex items-center justify-center md:justify-start gap-2 w-full transition-all duration-500 ease-in-out">
+              <h1 className="text-xl sm:text-2xl md:text-3xl font-black text-zinc-900 dark:text-white text-center md:text-left w-full transition-all duration-500 ease-in-out">
                 Jana Del Rosario
-                <BadgeCheck className="w-6 h-6 text-white dark:text-zinc-900 fill-black dark:fill-red-500 shrink-0" />
+                <BadgeCheck className="w-5 h-5 md:w-6 md:h-6 text-white dark:text-zinc-900 fill-black dark:fill-red-500 inline-block align-middle ml-1.5 md:ml-2 -mt-1" />
               </h1>
 
               <div className="flex items-center justify-center md:justify-start gap-2 text-zinc-500 dark:text-zinc-400 text-sm font-medium w-full transition-all duration-500 ease-in-out">
