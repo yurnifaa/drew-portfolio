@@ -5,7 +5,7 @@ This is a personal portfolio built to showcase my journey as a developer into Fu
 ## 📖 Overview
 
 ### 🔴 Live Demo ![Vercel Deploy](https://deploy-badge.vercel.app/vercel/janadelrosario?style=plastic)
-🔗 [janadelrosario.vercel.app](https://janadelrosario.vercel.app)
+🔗 [jmadelrosario.vercel.app](https://jmadelrosario.vercel.app)
 
 This website is deployed using Vercel, developed with TypeScript on the Next.js framework, and styled with React and Tailwind CSS. This project emphasizes modern web technologies, animation, and 3D interactivity. It is fully responsive and server-side rendered to ensure fast loading and a clean UI on any device. 
 
