@@ -2,8 +2,6 @@
 
 This is a personal portfolio built to showcase my journey as a developer into Full-Stack Development alongside my Computer Science studies as a 3rd year college student. This portfolio was designed to be more than just a resume; it's a demonstration of my technical capabilities when it comes to different technology stacks.
 
-![Portfolio Screenshot](./public/webpage_screenshot.png)
-
 ## 📖 Overview
 
 ### 🔴 Live Demo ![Vercel Deploy](https://deploy-badge.vercel.app/vercel/janadelrosario?style=plastic)
