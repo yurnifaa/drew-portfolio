@@ -9,7 +9,7 @@ import * as THREE from 'three';
 import './Dither.css';
 
 // Render at half resolution to cut shader work
-const DPR = 0.5;
+const DPR = 1;
 
 // Redraws the background at a fixed frame rate instead of every screen refresh
 function FrameLimiter({ fps = 30 }) {
