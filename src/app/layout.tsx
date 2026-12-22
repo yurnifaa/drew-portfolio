@@ -41,7 +41,7 @@ export default function RootLayout({
             enableMouseInteraction={true}
             mouseRadius={0.7}
             colorNum={5}
-            pixelSize={2}
+            pixelSize={1}
             waveAmplitude={0.4}
             waveFrequency={3}
             waveSpeed={0.03}

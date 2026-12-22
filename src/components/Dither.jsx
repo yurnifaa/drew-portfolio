@@ -8,6 +8,19 @@ import * as THREE from 'three';
 
 import './Dither.css';
 
+// Render at half resolution to cut shader work
+const DPR = 0.5;
+
+// Redraws the background at a fixed frame rate instead of every screen refresh
+function FrameLimiter({ fps = 30 }) {
+  const invalidate = useThree((state) => state.invalidate);
+  useEffect(() => {
+    const id = setInterval(() => invalidate(), 1000 / fps);
+    return () => clearInterval(id);
+  }, [fps, invalidate]);
+  return null;
+}
+
 const waveVertexShader = `
 precision highp float;
 varying vec2 vUv;
@@ -263,8 +276,8 @@ function DitheredWaves({
         />
       </mesh>
 
-      <EffectComposer>
-        <RetroEffect colorNum={colorNum} pixelSize={pixelSize} />
+      <EffectComposer multisampling={0}>
+        <RetroEffect colorNum={colorNum} pixelSize={pixelSize * DPR} />
       </EffectComposer>
 
       <mesh
@@ -297,9 +310,11 @@ export default function Dither({
     <Canvas
       className="dither-container"
       camera={{ position: [0, 0, 6] }}
-      dpr={1}
-      gl={{ antialias: true, preserveDrawingBuffer: true }}
+      dpr={DPR}
+      frameloop="demand"
+      gl={{ antialias: false }}
     >
+      <FrameLimiter />
       <DitheredWaves
         waveSpeed={waveSpeed}
         waveFrequency={waveFrequency}
