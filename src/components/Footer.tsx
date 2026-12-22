@@ -13,7 +13,7 @@ export default function Footer() {
             <div>
               <h2 className="text-xl font-black text-zinc-900 dark:text-white">Jana Del Rosario</h2>
               <p className="text-[14px] text-zinc-500 dark:text-zinc-400 mt-1 max-w-xs leading-relaxed">
-                Inspired by the fear of being average.
+                Let's Connect!
               </p>
             </div>
           </div>
