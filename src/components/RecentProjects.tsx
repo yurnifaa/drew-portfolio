@@ -9,8 +9,8 @@ import { cn } from "@/lib/utils";
 const projects = [
   {
     id: "BeU-Eyewear",
-    title: "BeU Eyewear",
-    description: "A Philippine optical e-commerce store for anti-radiation, photochromic and smart glasses.",
+    title: "BeU Eyewear | Online Shop",
+    description: "Be your best self. Eyewear should feel like part of your look, not an afterthought.",
     link: "https://beu-eyewear.vercel.app/home",
     iconPath: "/icons/BeU-Eyewear.png",
     // Wide logo: a wider tile that shows all of it instead of a cropped square
@@ -20,7 +20,7 @@ const projects = [
   // Built for a company under NDA: no `link`, so the card has no live-project icon
   {
     id: "DataLoom",
-    title: "DataLoom: Data Product Blueprint Generator",
+    title: "DataLoom | DPB Generator",
     description: "A blueprint registry and generator that streamlines data product requests.",
     iconPath: "/icons/Dataloom.png",
     iconClassName: "bg-white dark:bg-white",

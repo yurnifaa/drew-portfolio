@@ -95,22 +95,41 @@ export default function ProjectPage() {
           </div>
 
           {/*Link Button */}
-          <div className="flex flex-wrap gap-3 pt-2">
-            <a 
-              href={projectData.link} 
-              target="_blank" 
+          {/* Two columns from sm up, so each repository sits under its own app */}
+          <div className="grid gap-3 pt-2 w-fit sm:grid-flow-col sm:grid-rows-2">
+            <a
+              href={projectData.link}
+              target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex gap-2flex items-center gap-2 bg-black hover:bg-zinc-800 dark:bg-red-500 dark:hover:bg-red-800 transition-colors px-4 py-3 rounded-lg text-[14px] text-white dark:text-black font-black drop-shadow-none dark:drop-shadow-md"
+              className="inline-flex items-center justify-center gap-2 bg-black hover:bg-zinc-800 dark:bg-red-500 dark:hover:bg-red-800 transition-colors px-4 py-3 rounded-lg text-[14px] text-white dark:text-black font-black drop-shadow-none dark:drop-shadow-md"
             >
               <ExternalLink size={18} /> 587 Connect
+            </a>
+            <a
+              href="https://github.com/IJMPLM/587-connect"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="View Repository for 587 Connect"
+              className="inline-flex items-center justify-center gap-2 bg-zinc-100 dark:bg-zinc-800/80 hover:bg-zinc-200 dark:hover:bg-zinc-900/80 transition-colors px-4 py-3 rounded-lg border border-zinc-200 dark:border-zinc-700/80 shadow-sm text-[14px] text-zinc-600 dark:text-zinc-300 hover:text-zinc-700 dark:hover:text-zinc-400 font-black drop-shadow-none dark:drop-shadow-md"
+            >
+              <ExternalLink size={18} /> View Repository
             </a>
             <a
               href="https://587-admin-chi.vercel.app"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-zinc-100 dark:bg-zinc-800/80 hover:bg-zinc-200 dark:hover:bg-zinc-900/80 transition-colors px-4 py-3 rounded-lg border border-zinc-200 dark:border-zinc-700/80 shadow-sm text-[14px] text-zinc-600 dark:text-zinc-300 hover:text-zinc-700 dark:hover:text-zinc-400 font-black drop-shadow-none dark:drop-shadow-md w-fit"
+              className="inline-flex items-center justify-center gap-2 bg-black hover:bg-zinc-800 dark:bg-red-500 dark:hover:bg-red-800 transition-colors px-4 py-3 rounded-lg text-[14px] text-white dark:text-black font-black drop-shadow-none dark:drop-shadow-md"
             >
               <ExternalLink size={18} /> 587 Admin
+            </a>
+            <a
+              href="https://github.com/IJMPLM/587-admin"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="View Repository for 587 Admin"
+              className="inline-flex items-center justify-center gap-2 bg-zinc-100 dark:bg-zinc-800/80 hover:bg-zinc-200 dark:hover:bg-zinc-900/80 transition-colors px-4 py-3 rounded-lg border border-zinc-200 dark:border-zinc-700/80 shadow-sm text-[14px] text-zinc-600 dark:text-zinc-300 hover:text-zinc-700 dark:hover:text-zinc-400 font-black drop-shadow-none dark:drop-shadow-md"
+            >
+              <ExternalLink size={18} /> View Repository
             </a>
           </div>
         </div>

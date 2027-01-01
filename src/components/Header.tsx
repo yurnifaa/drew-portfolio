@@ -50,9 +50,9 @@ export default function Header() {
             </div>
           </div>
 
-          <div className="text-zinc-600 dark:text-zinc-300 text-[14px] md:text-[15px] text-justify leading-relaxed space-y-4 max-w-4xl border-t border-zinc-200 dark:border-zinc-800/90 pt-5 transition-all duration-500 ease-in-out">
+          <div className="text-zinc-600 dark:text-zinc-300 text-[14px] md:text-[15px] text-justify leading-relaxed space-y-6 max-w-4xl border-t border-zinc-200 dark:border-zinc-800/90 pt-5 transition-all duration-500 ease-in-out">
             <p>
-              I&apos;m a CS student and full-stack developer. I build custom compilers and complex software, and these days my thesis has me focused on applying specific algorithms to a real-world problem.
+              I build modern websites applications and systems, and these days I&apos;m focused on applying specific algorithms to a real-world problems.
             </p>
             <p>
               I recently finished interning at Globe Telecom as a Data Engineer for Network Analytics and Insights. I&apos;m currently finishing my Computer Science degree at Pamantasan ng Lungsod ng Maynila.

@@ -101,7 +101,7 @@ export default function ProjectPage() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-black hover:bg-zinc-800 dark:bg-red-500 dark:hover:bg-red-800 transition-colors px-4 py-3 rounded-lg text-[14px] text-white dark:text-black font-black drop-shadow-none dark:drop-shadow-md"
             >
-              <ExternalLink size={18} /> Live Demo
+              <ExternalLink size={18} /> BeU Eyewear
             </a>
             <a
               href={projectData.repository}
@@ -109,7 +109,7 @@ export default function ProjectPage() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-zinc-100 dark:bg-zinc-800/80 hover:bg-zinc-200 dark:hover:bg-zinc-900/80 transition-colors px-4 py-3 rounded-lg border border-zinc-200 dark:border-zinc-700/80 shadow-sm text-[14px] text-zinc-600 dark:text-zinc-300 hover:text-zinc-700 dark:hover:text-zinc-400 font-black drop-shadow-none dark:drop-shadow-md w-fit"
             >
-              <ExternalLink size={18} /> GitHub
+              <ExternalLink size={18} /> View Repository
             </a>
           </div>
         </div>
