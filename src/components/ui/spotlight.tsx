@@ -61,7 +61,7 @@ export function SpotLightItem({ children, className, ...props }: SpotLightItemPr
   const proximity = React.useContext(ProximityContext);
 
   return (
-    <div className={cn("group/spotlight-item relative h-full w-full rounded-2xl", className)}>
+    <div className="group/spotlight-item relative h-full w-full rounded-2xl">
       {/* Dynamic Border Layer */}
       <div
         aria-hidden
