@@ -3,7 +3,7 @@ import { Spotlight, SpotLightItem } from "@/components/ui/spotlight";
 
 export default function TechStack() {
   return (
-    <section className="bg-white/60 dark:bg-zinc-900/80 backdrop-blur-md rounded-2xl border border-zinc-200 dark:border-zinc-800 shadow-lg drop-shadow-none dark:drop-shadow-xl/60 w-full h-full overflow-hidden">
+    <section className="bg-white/85 dark:bg-zinc-900/90 rounded-2xl border border-zinc-200 dark:border-zinc-800 shadow-lg drop-shadow-none dark:drop-shadow-xl/60 w-full h-full overflow-hidden">
       <Spotlight ProximitySpotlight>
       <SpotLightItem className="p-6 md:p-8">
       <div className="flex items-center gap-3 mb-4">

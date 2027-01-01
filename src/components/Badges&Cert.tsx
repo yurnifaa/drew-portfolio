@@ -24,7 +24,7 @@ const BADGES: GoogleSkillBadge[] = [
 
 export default function GoogleBadges() {
   return (
-    <section className="bg-white/60 dark:bg-zinc-900/80 backdrop-blur-md rounded-2xl border border-zinc-200 dark:border-zinc-800 shadow-lg drop-shadow-none dark:drop-shadow-xl/60 w-full overflow-hidden">
+    <section className="bg-white/85 dark:bg-zinc-900/90 rounded-2xl border border-zinc-200 dark:border-zinc-800 shadow-lg drop-shadow-none dark:drop-shadow-xl/60 w-full overflow-hidden">
       <Spotlight ProximitySpotlight>
       <SpotLightItem className="flex flex-col gap-5 p-6">
 
@@ -67,7 +67,7 @@ export default function GoogleBadges() {
               </p>
             </div>
 
-            <div className="absolute top-6 right-6 opacity-0 group-hover:opacity-100 transition-opacity bg-white/90 dark:bg-zinc-900/80 p-1.5 rounded-md backdrop-blur-sm shadow-lg border border-black/30 dark:border-red-500/30">
+            <div className="absolute top-6 right-6 opacity-0 group-hover:opacity-100 transition-opacity bg-white/90 dark:bg-zinc-900/80 p-1.5 rounded-md shadow-lg border border-black/30 dark:border-red-500/30">
               <ExternalLink className="w-4 h-4 text-black dark:text-red-400" />
             </div>
           </a>

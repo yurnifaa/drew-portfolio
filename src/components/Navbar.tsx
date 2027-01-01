@@ -122,7 +122,7 @@ export default function Navbar() {
         onClick={handleContainerClick}
         className={cn(
           "flex items-center overflow-hidden rounded-full border h-12",
-          "bg-white/80 dark:bg-zinc-900/80 backdrop-blur-sm",
+          "bg-white/90 dark:bg-zinc-900/90",
           "border-zinc-200 dark:border-zinc-800",
           "shadow-lg drop-shadow-none dark:drop-shadow-xl/60",
           !isExpanded && "cursor-pointer justify-center"

@@ -26,12 +26,16 @@ export default function DitherWrapper(props: any) {
   const isDark = useIsDarkTheme();
 
   useEffect(() => {
-    // Wait for the browser to be "idle" before loading the heavy background
-    // This allows the text and LCP element to paint FIRST.
-    const timer = setTimeout(() => {
-      setShouldLoad(true);
-    }, 100); // 100ms delay is imperceptible to users but huge for Lighthouse
+    // Load the background once the browser is idle, so text and images come first
+    const load = () => setShouldLoad(true);
 
+    if (typeof window.requestIdleCallback === 'function') {
+      const id = window.requestIdleCallback(load, { timeout: 2000 });
+      return () => window.cancelIdleCallback(id);
+    }
+
+    // Safari has no requestIdleCallback
+    const timer = setTimeout(load, 200);
     return () => clearTimeout(timer);
   }, []);
 

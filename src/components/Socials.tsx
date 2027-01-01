@@ -4,7 +4,7 @@ import { Spotlight, SpotLightItem } from "@/components/ui/spotlight";
 
 export default function Socials() {
   return (
-    <section className="bg-white/60 dark:bg-zinc-900/80 backdrop-blur-md rounded-2xl border border-zinc-200 dark:border-zinc-800 shadow-lg drop-shadow-none dark:drop-shadow-xl/60 overflow-hidden">
+    <section className="bg-white/85 dark:bg-zinc-900/90 rounded-2xl border border-zinc-200 dark:border-zinc-800 shadow-lg drop-shadow-none dark:drop-shadow-xl/60 overflow-hidden">
       <Spotlight ProximitySpotlight>
       <SpotLightItem className="p-6">
       <div className="flex items-center gap-4 mb-6">

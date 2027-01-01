@@ -53,13 +53,13 @@ export default function ProjectPage() {
       </Link>
 
       {/* Main Content Container */}
-      <div className="w-full bg-white/60 dark:bg-zinc-900/80 backdrop-blur-md rounded-3xl border border-zinc-200 dark:border-zinc-800 shadow-2xl relative overflow-hidden">
+      <div className="w-full bg-white/85 dark:bg-zinc-900/90 rounded-3xl border border-zinc-200 dark:border-zinc-800 shadow-2xl relative overflow-hidden">
       <Spotlight ProximitySpotlight>
       <SpotLightItem className="flex flex-col lg:flex-row gap-8 lg:gap-12 p-6 md:p-10 lg:p-12">
 
         {/* Background Glow */}
         <div className="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none rounded-3xl z-0">
-          <div className="absolute -top-[20%] -left-[10%] w-[50%] h-[50%] bg-black/5 dark:bg-red-500/5 blur-[120px] rounded-full" />
+          <div className="absolute -top-[30%] -left-[20%] w-[70%] h-[70%] bg-radial-[closest-side] from-black/5 dark:from-red-500/5 to-transparent" />
         </div>
 
         {/* Left Column: Info & Tech Stack */}
@@ -132,14 +132,14 @@ export default function ProjectPage() {
             <div className="absolute inset-0 flex items-center justify-between p-3 md:p-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
               <button 
                 onClick={prevImage} 
-                className="bg-black/60 hover:bg-black/90 text-white p-2 md:p-2.5 rounded-full backdrop-blur-md transition-all border border-white/10 hover:scale-110"
+                className="bg-black/60 hover:bg-black/90 text-white p-2 md:p-2.5 rounded-full transition-all border border-white/10 hover:scale-110"
                 aria-label="Previous image"
               >
                 <ChevronLeft size={20} />
               </button>
               <button 
                 onClick={nextImage} 
-                className="bg-black/60 hover:bg-black/90 text-white p-2 md:p-2.5 rounded-full backdrop-blur-md transition-all border border-white/10 hover:scale-110"
+                className="bg-black/60 hover:bg-black/90 text-white p-2 md:p-2.5 rounded-full transition-all border border-white/10 hover:scale-110"
                 aria-label="Next image"
               >
                 <ChevronRight size={20} />

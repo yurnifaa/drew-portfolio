@@ -15,9 +15,7 @@ export default function Home() {
     <main className="min-h-screen w-full overflow-x-hidden px-4 md:px-8 pt-24 md:pt-28 pb-4 md:pb-8 max-w-5xl mx-auto space-y-6 md:space-y-8">
       
       {/* Hero / Header section (Now containing your About text) */}
-      <Reveal>
-        <Header />
-      </Reveal>
+      <Header />
       
       {/* 50/50 Pane: Experience & Tech Stack */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-8 w-full">

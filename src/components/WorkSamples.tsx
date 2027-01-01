@@ -91,7 +91,7 @@ export default function WorkSamples() {
       width: "80%",
       maxWidth: "560px",
       aspectRatio: "16/9", 
-      transition: "all 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+      transition: "transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94), opacity 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94), filter 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94)",
       transformOrigin: "center center",
     };
 
@@ -99,13 +99,13 @@ export default function WorkSamples() {
       case "center":
         return { ...baseStyle, transform: "translateX(0) scale(1) translateZ(0)", zIndex: 10, opacity: 1 };
       case "right-1":
-        return { ...baseStyle, transform: "translateX(40%) scale(0.85) translateZ(-100px)", zIndex: 5, opacity: 0.6, filter: "brightness(40%) blur(1px)" };
+        return { ...baseStyle, transform: "translateX(40%) scale(0.85) translateZ(-100px)", zIndex: 5, opacity: 0.6, filter: "brightness(40%)" };
       case "right-2":
-        return { ...baseStyle, transform: "translateX(75%) scale(0.7) translateZ(-200px)", zIndex: 1, opacity: 0.3, filter: "brightness(20%) blur(2px)" };
+        return { ...baseStyle, transform: "translateX(75%) scale(0.7) translateZ(-200px)", zIndex: 1, opacity: 0.3, filter: "brightness(20%)" };
       case "left-1":
-        return { ...baseStyle, transform: "translateX(-40%) scale(0.85) translateZ(-100px)", zIndex: 5, opacity: 0.6, filter: "brightness(40%) blur(1px)" };
+        return { ...baseStyle, transform: "translateX(-40%) scale(0.85) translateZ(-100px)", zIndex: 5, opacity: 0.6, filter: "brightness(40%)" };
       case "left-2":
-        return { ...baseStyle, transform: "translateX(-75%) scale(0.7) translateZ(-200px)", zIndex: 1, opacity: 0.3, filter: "brightness(20%) blur(2px)" };
+        return { ...baseStyle, transform: "translateX(-75%) scale(0.7) translateZ(-200px)", zIndex: 1, opacity: 0.3, filter: "brightness(20%)" };
       default:
         return { ...baseStyle, transform: "scale(0.5)", opacity: 0, pointerEvents: "none", zIndex: 0 };
     }
@@ -113,11 +113,11 @@ export default function WorkSamples() {
 
   return (
     <>
-      <section className="bg-white/60 dark:bg-zinc-900/80 backdrop-blur-md rounded-2xl border border-zinc-200 dark:border-zinc-800 shadow-lg drop-shadow-none dark:drop-shadow-xl/60 w-full overflow-hidden relative">
+      <section className="bg-white/85 dark:bg-zinc-900/90 rounded-2xl border border-zinc-200 dark:border-zinc-800 shadow-lg drop-shadow-none dark:drop-shadow-xl/60 w-full overflow-hidden relative">
       <Spotlight ProximitySpotlight>
       <SpotLightItem className="flex flex-col p-6">
 
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-3/4 h-3/4 bg-black/5 dark:bg-red-500/10 blur-[100px] pointer-events-none rounded-full" />
+        <div className="absolute inset-0 bg-radial-[closest-side] from-black/5 dark:from-red-500/10 to-transparent pointer-events-none" />
 
         <div className="flex items-center gap-3 mb-8 shrink-0 relative z-10">
           <ImageIcon size={20} strokeWidth={2.5} className="text-black/70 dark:text-red-500/70" />
@@ -155,7 +155,7 @@ export default function WorkSamples() {
                   
                   {/* Hover Overlay for Center Card */}
                   {isCenter && (
-                    <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center backdrop-blur-[2px]">
+                    <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
                       <span className="flex items-center gap-2 bg-zinc-900/90 border border-zinc-700 text-zinc-100 px-5 py-2.5 rounded-full font-medium shadow-xl transform translate-y-4 group-hover:translate-y-0 transition-all duration-300 hover:text-red-400">
                         <Maximize2 size={18} /> View Fullscreen
                       </span>
@@ -168,7 +168,7 @@ export default function WorkSamples() {
 
           <button
             onClick={prevSlide}
-            className="absolute left-0 sm:left-4 top-1/2 -translate-y-1/2 z-20 bg-zinc-900/80 hover:bg-zinc-800 dark:hover:bg-red-500 text-zinc-400 hover:text-white border border-zinc-700 hover:border-zinc-800 dark:hover:border-red-500 p-3 rounded-full backdrop-blur-md transition-all duration-300 shadow-xl"
+            className="absolute left-0 sm:left-4 top-1/2 -translate-y-1/2 z-20 bg-zinc-900/80 hover:bg-zinc-800 dark:hover:bg-red-500 text-zinc-400 hover:text-white border border-zinc-700 hover:border-zinc-800 dark:hover:border-red-500 p-3 rounded-full transition-all duration-300 shadow-xl"
             aria-label="Previous slide"
           >
             <ChevronLeft size={24} />
@@ -176,7 +176,7 @@ export default function WorkSamples() {
 
           <button
             onClick={nextSlide}
-            className="absolute right-0 sm:right-4 top-1/2 -translate-y-1/2 z-20 bg-zinc-900/80 hover:bg-zinc-800 dark:hover:bg-red-500 text-zinc-400 hover:text-white border border-zinc-700 hover:border-zinc-800 dark:hover:border-red-500 p-3 rounded-full backdrop-blur-md transition-all duration-300 shadow-xl"
+            className="absolute right-0 sm:right-4 top-1/2 -translate-y-1/2 z-20 bg-zinc-900/80 hover:bg-zinc-800 dark:hover:bg-red-500 text-zinc-400 hover:text-white border border-zinc-700 hover:border-zinc-800 dark:hover:border-red-500 p-3 rounded-full transition-all duration-300 shadow-xl"
             aria-label="Next slide"
           >
             <ChevronRight size={24} />
@@ -215,7 +215,7 @@ export default function WorkSamples() {
       {/* Lightbox Modal Overlay */}
       {expandedImage && (
         <div 
-          className="fixed inset-0 z-100 flex items-center justify-center bg-zinc-950/95 backdrop-blur-xl p-4 md:p-8 transition-opacity"
+          className="fixed inset-0 z-100 flex items-center justify-center bg-zinc-950/95 p-4 md:p-8 transition-opacity"
           onClick={() => setExpandedImage(null)} 
         >
           <button 

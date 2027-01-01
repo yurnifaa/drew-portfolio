@@ -21,7 +21,7 @@ export default function Reveal({
       
       // 3. The settings for the scroll trigger
       viewport={{ 
-        once: false, // false = animate EVERY time it enters/leaves view
+        once: true, // animate only the first time, so scrolling back is free
         margin: "-10% 0px -10% 0px" // Triggers when the element is 10% into the screen
       }}
       
