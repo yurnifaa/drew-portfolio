@@ -3,8 +3,9 @@ import { Briefcase } from "lucide-react";
 import { Spotlight, SpotLightItem } from "@/components/ui/spotlight";
 
 const experiences = [
-  { title: "Data Engineer Intern", organization: "Globe Telecom Inc.", year: "2026" },
   { title: "BS Computer Science", organization: "Pamantasan ng Lungsod ng Maynila", year: "2027" },
+  { title: "Data Engineer Intern", organization: "Globe Telecom Inc.", year: "2026" },
+  { title: "AGSIP Intern", organization: "Ayala Group Corporation", year: "2026" },
   { title: "Externals Junior Officers", organization: "PLM CISTM - Student Council", year: "2025" },
   { title: "Internals Committee", organization: "PLM Computer Science Society", year: "2024" },
   { title: "PLM DOST Scholars Member", organization: "Pamantasan ng Lungsod ng Maynila", year: "2023" },

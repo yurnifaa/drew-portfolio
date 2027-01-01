@@ -6,6 +6,7 @@ import { Image as ImageIcon, ChevronLeft, ChevronRight, X, Maximize2 } from "luc
 import { Spotlight, SpotLightItem } from "@/components/ui/spotlight";
 
 const projects = [
+  { id: 12, title: "BeU Eyewear", role: "E-Commerce Web Platform", image: "/icons/ws12.png" },
   { id: 1, title: "Barangay 587 Connect", role: "Resident & Admin Based Web App", image: "/icons/ws1.png" },
   { id: 2, title: "HariKnows", role: "AI Integrated Helpdesk Portal", image: "/icons/ws2.png" },
   { id: 3, title: "SeaStack", role: "Custom Programming Language", image: "/icons/ws3.png" },

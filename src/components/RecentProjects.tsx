@@ -4,10 +4,29 @@ import Image from "next/image";
 import Link from "next/link";
 import { LayoutPanelLeft, ExternalLink, ArrowRight } from "lucide-react";
 import { Spotlight, SpotLightItem } from "@/components/ui/spotlight";
+import { cn } from "@/lib/utils";
 
 const projects = [
   {
-    id: "587-Connect", 
+    id: "BeU-Eyewear",
+    title: "BeU Eyewear",
+    description: "A Philippine optical e-commerce store for anti-radiation, photochromic and smart glasses.",
+    link: "https://beu-eyewear.vercel.app/home",
+    iconPath: "/icons/BeU-Eyewear.png",
+    // Wide logo: a wider tile that shows all of it instead of a cropped square
+    iconWidth: 64,
+    iconClassName: "w-16 object-contain bg-white dark:bg-white",
+  },
+  // Built for a company under NDA: no `link`, so the card has no live-project icon
+  {
+    id: "DataLoom",
+    title: "DataLoom: Data Product Blueprint Generator",
+    description: "A blueprint registry and generator that streamlines data product requests.",
+    iconPath: "/icons/Dataloom.png",
+    iconClassName: "bg-white dark:bg-white",
+  },
+  {
+    id: "587-Connect",
     title: "587 Connect & 587 Admin Portal",
     description: "A centralized Barangay Information Management System for Barangay 587, Sta. Mesa, Manila.",
     longDescription: "This all-in-one community management system automates the existing manual workload to improve efficiency and accessibility. In contrast to the existing system, it automatically encodes resident information from the database into the document template. Additionally, problem reports allow residents to provide a detailed description of their report using images and text. These reports are tracked with real-time updates shared with residents.",
@@ -94,9 +113,9 @@ export default function RecentProjects() {
               <Image
                 src={project.iconPath}
                 alt={project.title}
-                width={40}
+                width={project.iconWidth ?? 40}
                 height={40}
-                className="rounded-lg shrink-0 object-cover drop-shadow-none dark:drop-shadow-lg/40 bg-zinc-100 dark:bg-zinc-900"
+                className={cn("rounded-lg shrink-0 object-cover drop-shadow-none dark:drop-shadow-lg/40 bg-zinc-100 dark:bg-zinc-900", project.iconClassName)}
               />
               <div className="flex-1 min-w-0 pt-0.5">
                 <h3 className="font-bold text-[14px] md:text-[16px] text-zinc-800 dark:text-zinc-100 leading-tight mb-1">{project.title}</h3>
@@ -107,7 +126,7 @@ export default function RecentProjects() {
               {project.description}
             </p>
 
-            <div className="flex items-center justify-between mt-auto pt-3 border-t border-zinc-200 dark:border-zinc-800/80">
+            <div className="flex items-center justify-between min-h-[41px] mt-auto pt-3 border-t border-zinc-200 dark:border-zinc-800/80">
               <Link
                 href={`/${project.id}`}
                 className="text-[13px] font-medium text-black dark:text-red-500 hover:text-zinc-700 dark:hover:text-red-400 flex items-center gap-1.5 transition-colors group/btn"
@@ -115,15 +134,17 @@ export default function RecentProjects() {
                 Learn More
                 <ArrowRight size={14} className="transform group-hover/btn:translate-x-1 transition-transform" />
               </Link>
-              <a
-                href={project.link}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-zinc-500 hover:text-zinc-700 dark:hover:text-zinc-300 transition-colors p-1.5 hover:bg-zinc-200 dark:hover:bg-zinc-700/50 rounded-full"
-                title="Visit Live Project"
-              >
-                <ExternalLink size={16} />
-              </a>
+              {project.link && (
+                <a
+                  href={project.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-zinc-500 hover:text-zinc-700 dark:hover:text-zinc-300 transition-colors p-1.5 hover:bg-zinc-200 dark:hover:bg-zinc-700/50 rounded-full"
+                  title="Visit Live Project"
+                >
+                  <ExternalLink size={16} />
+                </a>
+              )}
             </div>
           </div>
         ))}

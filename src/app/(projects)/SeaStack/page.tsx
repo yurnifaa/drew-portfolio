@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowLeft, ExternalLink, ChevronLeft, ChevronRight, Code2, Sparkles } from "lucide-react";
+import { ArrowLeft, ExternalLink, ChevronLeft, ChevronRight, Code2, Star } from "lucide-react";
 import { Spotlight, SpotLightItem } from "@/components/ui/spotlight";
 
 const projectData = {
@@ -43,7 +43,7 @@ export default function ProjectPage() {
       {/* Top Navigation */}
       <Link 
         href="/" 
-        className="text-zinc-600 dark:text-zinc-300 hover:text-zinc-900 dark:hover:text-zinc-100 text-sm md:text-base font-medium flex items-center gap-2 mb-6 md:mb-10 transition-colors w-fit group"
+        className="h-12 px-5 mt-2 md:mt-0 mb-6 md:mb-10 w-fit flex items-center gap-2 rounded-full border bg-white/90 dark:bg-zinc-900/90 border-zinc-200 dark:border-zinc-800 shadow-lg drop-shadow-none dark:drop-shadow-xl/60 text-zinc-600 dark:text-zinc-300 hover:text-black dark:hover:text-red-500 text-sm md:text-base font-medium transition-colors group"
       >
         <ArrowLeft size={18} className="transform group-hover:-translate-x-1 transition-transform" />
         Back to Portfolio
@@ -161,7 +161,7 @@ export default function ProjectPage() {
           {/* Key Features List */}
           <div className="bg-zinc-100/60 dark:bg-zinc-900/50 border border-zinc-200 dark:border-zinc-800/50 rounded-2xl p-6 lg:p-8 flex-1 shadow-inner">
             <div className="flex items-center gap-2.5 mb-5 md:mb-6">
-              <Sparkles size={18} className="text-black dark:text-red-500" />
+              <Star size={18} className="text-black dark:text-red-500" />
               <h3 className="text-xs md:text-sm font-bold text-zinc-700 dark:text-zinc-200 uppercase tracking-wider">Key Features</h3>
             </div>
             <ul className="space-y-3.5 md:space-y-4">

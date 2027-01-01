@@ -55,7 +55,7 @@ export default function Header() {
               I&apos;m a CS student and full-stack developer. I build custom compilers and complex software, and these days my thesis has me focused on applying specific algorithms to a real-world problem.
             </p>
             <p>
-              Right now, I&apos;m interning at Globe Telecom as a Data Engineer for Network Analytics and Insights. I love turning complex and raw data into practical tools.
+              I recently finished interning at Globe Telecom as a Data Engineer for Network Analytics and Insights. I&apos;m currently finishing my Computer Science degree at Pamantasan ng Lungsod ng Maynila.
             </p>
           </div>
 
